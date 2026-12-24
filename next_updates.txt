@@ -1,0 +1,14 @@
+The hover effect on the homepage is a solid color when hovering at the district level. However, when the 
+cursor is hovering over the same districts in the same region on the homepage it doesn't use
+the appropriate district color. That color is grey I suppose. Correct this so it uses the hover color at the 
+district level. When hovering on the homepage or the disctrict level, keep the solid color hovering feature but only use 
+the border highlighting color when a district is/has been selected.
+
+The menu on the left hand side of the screen, allow the keyboard shortcut be the last on the menu. So we have
+zoom controls, full screen, 3D, dark/light mode and finally keyboard shortcuts.
+
+Ensure mobile responsiveness. Also check dark mode and light mode on mobile.
+
+Google Analytics Integration.
+
+Pushing the code to github.

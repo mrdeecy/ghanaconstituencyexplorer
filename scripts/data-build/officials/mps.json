@@ -1,0 +1,2575 @@
+{
+  "sources": [
+    {
+      "url": "https://parliament.gh/members",
+      "title": "Parliament of Ghana - Members of Parliament (pages 1-7)",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_MPs_elected_in_the_2024_Ghanaian_general_election",
+      "title": "List of MPs elected in the 2024 Ghanaian general election - Wikipedia",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.graphic.com.gh/news/politics/ewurabena-aubynn-sworn-in-as-ablekuma-north-mp-after-minority-walkout.html",
+      "title": "Ewurabena Aubynn sworn in as Ablekuma North MP after Minority walkout - Graphic Online",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.graphic.com.gh/news/politics/speaker-swears-in-akwatia-and-tamale-central-mps.html",
+      "title": "Speaker swears in Akwatia and Tamale Central MPs - Graphic Online",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://gna.org.gh/2025/10/ndcs-bernard-bediako-baidoo-prof-alidu-seidu-sworn-in-as-mps/",
+      "title": "NDC's Bernard Bediako Baidoo, Prof Alidu Seidu sworn in as MPs - GNA",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.graphic.com.gh/news/politics/akwatia-by-election-provisional-results.html",
+      "title": "Akwatia by-election: Final results - Graphic Online",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://parliament.gh/news?CO=285",
+      "title": "Speaker Swears-In Baba Jamal As MP For Ayawaso East - Parliament of Ghana",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Baba-Jamal-officially-sworn-in-as-Ayawaso-East-MP-2025162",
+      "title": "Baba Jamal officially sworn in as Ayawaso East MP - GhanaWeb",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/BREAKING-NPP-retains-seat-as-Supreme-Court-cancels-Kpandai-rerun-order-2019187",
+      "title": "BREAKING: NPP retains seat as Supreme Court cancels Kpandai rerun order - GhanaWeb",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.myjoyonline.com/samuel-abu-jinapor-retains-damongo-seat-with-52/",
+      "title": "Samuel Abu Jinapor retains Damongo seat with 52% - MyJoyOnline",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://gna.org.gh/2026/11/bedzrah-outlines-ho-west-development-plans-supports-22-communities/",
+      "title": "Bedzrah outlines Ho West development plans, supports 22 communities - GNA",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Insensitive-cocoa-price-cuts-Effiduase-Asokore-MP-blasts-govt-2029751",
+      "title": "Insensitive cocoa price cuts: Effiduase-Asokore MP blasts govt - GhanaWeb",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.modernghana.com/news/1504854/kumbungu-mp-dce-donate-1200-dual-desks-to-boost.html",
+      "title": "Kumbungu MP, DCE donate 1,200 dual desks - Modern Ghana",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://gna.org.gh/2025/10/wiawso-mp-promises-to-fix-asawinso-esaakrom-road/",
+      "title": "Wiawso MP promises to fix Asawinso-Esaakrom Road - GNA",
+      "accessed": "2026-12-23"
+    },
+    {
+      "url": "https://www.ghanaweb.com/GhanaHomePage/politics/EC-to-conduct-Ayawaso-East-by-election-on-March-3-following-death-of-MP-Mahama-Naser-Toure-2017639",
+      "title": "EC to conduct Ayawaso East by-election on March 3 following death of MP Mahama Naser Toure - GhanaWeb",
+      "accessed": "2026-12-23"
+    }
+  ],
+  "mps": {
+    "Asunafo North": {
+      "name": "Haruna Mohammed",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asunafo South": {
+      "name": "Eric Opoku",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asutifi North": {
+      "name": "Ebenezer Kwaku Addo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asutifi South": {
+      "name": "Collins Dauda",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tano North": {
+      "name": "Gideon Boako",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tano South": {
+      "name": "Charles Asiedu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akrofuom": {
+      "name": "Joseph Azumah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Adansi-Asokwa": {
+      "name": "Godwin Animli Dorgbadzi-Dorani",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Fomena": {
+      "name": "Andrew Asiamah Amoako",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "New Edubiase": {
+      "name": "Abdul-Salam Adams",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Afigya Kwabre North": {
+      "name": "Collins Adomako-Mensah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Afigya Kwabre South": {
+      "name": "Damata Ama Appianimaa Salam",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ahafo Ano North": {
+      "name": "Eric Nana Agyemang-Prempeh",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ahafo Ano South East": {
+      "name": "Yakubu Mohammed",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ahafo Ano South West": {
+      "name": "Elvis Osei Mensah Dapaah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Odotobri": {
+      "name": "Anthony Mmieh",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Manso Edubia": {
+      "name": "Yaw Frimpong Addo",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Manso Nkwanta": {
+      "name": "Tweneboa Kodua Fokuo",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asante Akim Central": {
+      "name": "Kwame Anyimadu-Antwi",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asante Akim North": {
+      "name": "Ohene Kwame Frimpong",
+      "party": "Independent",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asante Akim South": {
+      "name": "Kwaku Asante-Boateng",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asawase": {
+      "name": "Mohammed Mubarak Muntaka",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asokwa": {
+      "name": "Patricia Appiagyei",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Atwima-Kwanwoma": {
+      "name": "Kofi Amankwa-Manu",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Atwima Mponua": {
+      "name": "Seth Osei-Akoto",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Atwima-Nwabiagya South": {
+      "name": "Shirley Kyei",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Atwima-Nwabiagya North": {
+      "name": "Frank Yeboah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bekwai": {
+      "name": "Ralph Poku-Adusei",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bosome-Freho": {
+      "name": "Nana Asafo-Adjei Ayeh",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bosomtwe": {
+      "name": "Yaw Osei Adutwum",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ejisu": {
+      "name": "Kwabena Boateng",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ejura-Sekyedumase": {
+      "name": "Bawah Muhammad Braimah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Juaben": {
+      "name": "Francis Kwabena Berepong Owusu-Akyaw",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bantama": {
+      "name": "Francis Asenso-Boakye",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Manhyia North": {
+      "name": "Akwasi Konadu",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Manhyia South": {
+      "name": "Nana Agyei Baffour Awuah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nhyiaeso": {
+      "name": "Stephen Amoah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Subin": {
+      "name": "Kofi Obiri Yeboah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kwabre East": {
+      "name": "Akwasi Gyamfi Onyina-Acheampong",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kwadaso": {
+      "name": "Kingsley Nyarko",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Mampong": {
+      "name": "Kwaku Ampratwum-Sarpong",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Obuasi East": {
+      "name": "Patrick Boakye-Yiadom",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Obuasi West": {
+      "name": "Kwaku Agyeman Kwarteng",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Offinso South": {
+      "name": "Isaac Yaw Opoku",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Offinso North": {
+      "name": "Fred Kyei Asamoah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Oforikrom": {
+      "name": "Michael Kwasi Aidoo",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Old Tafo": {
+      "name": "Vincent Ekow Assafuah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sekyere Afram Plains": {
+      "name": "Nasira Afrah Gyekye",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nsuta-Kwamang-Beposo": {
+      "name": "Adelaide Ntim",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Effiduase-Asokore": {
+      "name": "Nana Ayew Afriye",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        1,
+        11
+      ]
+    },
+    "Kumawu": {
+      "name": "Ernest Yaw Anim",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Afigya Sekyere East": {
+      "name": "Mavis Nkansah-Boadu",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Suame": {
+      "name": "John Darko",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Banda Ahenkro": {
+      "name": "Ahmed Ibrahim",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Berekum East": {
+      "name": "Ampaabeng Kyeremeh Simon",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Berekum West": {
+      "name": "Dickson Kyere-Duah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Dormaa Central": {
+      "name": "John Kwame Adu Jack",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Dormaa East": {
+      "name": "Rachel Amma Owusuah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Dormaa West": {
+      "name": "Vincent Oppong Asamoah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Jaman North": {
+      "name": "Frederick Yaw Ahenkwah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Jaman South": {
+      "name": "Kwadwo Damoah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sunyani East": {
+      "name": "Seid Mubarak",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sunyani West": {
+      "name": "Millicent Yeboah Amankwah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tain": {
+      "name": "Adama Sulemana",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Wenchi": {
+      "name": "Seidu Haruna",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Atebubu-Amantin": {
+      "name": "Sanja Nanja",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kintampo North": {
+      "name": "Joseph Kwame Kumah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kintampo South": {
+      "name": "Felicia Adjei",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nkoranza North": {
+      "name": "Joseph Kwasi Mensah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nkoranza South": {
+      "name": "Emmanuel Kwadwo Agyekum",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Pru East": {
+      "name": "Emmanuel Kwaku Boam",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Pru West": {
+      "name": "Emmanuel Kofi Ntekuni",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sene East": {
+      "name": "Dominic Napare",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sene West": {
+      "name": "Kwame Twumasi Ampofo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Techiman South": {
+      "name": "Martin Adjei-Mensah Korsah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Techiman North": {
+      "name": "Elizabeth Ofosu-Adjare",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Abura-Asebu-Kwamankese": {
+      "name": "Felix Kwakye Ofosu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Agona East": {
+      "name": "Queenstar Maame Pokuah Sawyerr",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Agona West": {
+      "name": "Ernestina Ofori Dangbey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ajumako-Enyan-Essiam": {
+      "name": "Cassiel Ato Baah Forson",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asikuma-Odoben-Brakwa": {
+      "name": "Alhassan Kobina Ghansah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Assin Central": {
+      "name": "Nurein Shaibu Migyimah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Assin North": {
+      "name": "James Gyakye Quayson",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Assin South": {
+      "name": "John Ntim Fordjour",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Awutu-Senya East": {
+      "name": "Phillis Naa Koryoo Okunor",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Awutu-Senya West": {
+      "name": "Gizella Akushika Tetteh-Agbotui",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Cape Coast North": {
+      "name": "Kwamena Minta Nyarku",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Cape Coast South": {
+      "name": "George Kweku Ricketts-Hagan",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Effutu": {
+      "name": "Alexander Kwamena Afenyo-Markin",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ekumfi": {
+      "name": "Othniel Ekow Kwainoe",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Gomoa Central": {
+      "name": "Asare Kwame Obeng",
+      "party": "Independent",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Gomoa East": {
+      "name": "Desmond De-Graft Paitoo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Gomoa West": {
+      "name": "Richard Gyan-Mensah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Komenda-Edina-Eguafo-Abirem": {
+      "name": "Samuel Atta-Mills",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Mfantseman": {
+      "name": "Ebenezer Prince Arhin",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Twifo-Atti Morkwa": {
+      "name": "David Theophilus Dominic Vondee",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Hemang Lower Denkyira": {
+      "name": "Lawrence Agyinsam",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Upper Denkyira East": {
+      "name": "Emelia Ankomah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Upper Denkyira West": {
+      "name": "Rudolf Amoako-Gyampah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Abuakwa North": {
+      "name": "Nana Ampaw Kwame Addo-Frempong",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Abuakwa South": {
+      "name": "Kingsley Agyemang",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Achiase": {
+      "name": "Kofi Ahenkorah Marfo",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akuapem North": {
+      "name": "Samuel Awuku",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akuapem South": {
+      "name": "Lawrencia Dziwornu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ofoase-Ayirebi": {
+      "name": "Kojo Oppong Nkrumah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asene Akroso Manso": {
+      "name": "George Kwame Aboagye",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Asuogyaman": {
+      "name": "Thomas Nyarko Ampem",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Atiwa East": {
+      "name": "Abena Osei-Asare",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Atiwa West": {
+      "name": "Korkor Laurette Asante",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ayensuano": {
+      "name": "Ida Adjoa Asiedu",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akim Oda": {
+      "name": "Alexander Akwasi Acquah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Abirem": {
+      "name": "Charles Asuako Owiredu",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akim Swedru": {
+      "name": "Kennedy Nyarko Osei",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akwatia": {
+      "name": "Bernard Bediako Baidoo",
+      "party": "NDC",
+      "since": "2025-10-21",
+      "sources": [
+        0,
+        5,
+        3,
+        4
+      ],
+      "note": "Won the 2 September 2025 by-election held after the death of NPP MP Ernest Yaw Kumi; sworn in 21 October 2025."
+    },
+    "Fanteakwa North": {
+      "name": "Kwame Appiah Kodua",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Fanteakwa South": {
+      "name": "Duke William Allen Kwame Amoako-Atta Ofori-Atta",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kade": {
+      "name": "Alexander Agyare",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Afram Plains North": {
+      "name": "Worlase Kpeli",
+      "party": "Independent",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Afram Plains South": {
+      "name": "Joseph Appiah Boateng",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Abetifi": {
+      "name": "Bryan Acheampong",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Mpraeso": {
+      "name": "Davis Ansah Opoku",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nkawkaw": {
+      "name": "Joseph Frempong",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Lower Manya": {
+      "name": "Ebenezer Okletey Terlabi",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "New Juaben North": {
+      "name": "Nana Osei-Adjei",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "New Juaben South": {
+      "name": "Michael Baafi Okyere",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nsawam Adoagyiri": {
+      "name": "Frank Annoh-Dompreh",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Okere": {
+      "name": "Daniel Nana Addo-Kenneth",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Suhum": {
+      "name": "Frank Asiedu Bekoe",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Upper Manya": {
+      "name": "Bismark Tetteh Nyarko",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Upper West Akim": {
+      "name": "Emmanuel Drah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Lower West Akim": {
+      "name": "Owen Kwame Frimpong",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Yilo Krobo": {
+      "name": "Albert Tetteh Nyakotey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ablekuma Central": {
+      "name": "Dan Abdul-Latif",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ablekuma North": {
+      "name": "Ewurabena Aubynn",
+      "party": "NDC",
+      "since": "2025-07-22",
+      "sources": [
+        0,
+        2
+      ],
+      "note": "Declared winner after the 11 July 2025 rerun in 19 polling stations; sworn in 22 July 2025."
+    },
+    "Ablekuma West": {
+      "name": "Kweku Addo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ablekuma South": {
+      "name": "Alfred Okoe Vanderpuije",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Odododiodio": {
+      "name": "Alfred Nii Kotey Ashie",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Okaikwei Central": {
+      "name": "Patrick Yaw Boamah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Okaikwei South": {
+      "name": "Ernest Adomako",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ada": {
+      "name": "Comfort Doyoe Cudjoe",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sege": {
+      "name": "Daniel Keshi Bessey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Adenta": {
+      "name": "Mohammed Adamu Ramadan",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ashaiman": {
+      "name": "Ernest Henry Norgbey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ayawaso Central": {
+      "name": "Abdul Rauf Tongym Tubazu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ayawaso East": {
+      "name": "Baba Jamal Mohammed Ahmed",
+      "party": "NDC",
+      "since": "2026-03-10",
+      "sources": [
+        0,
+        6,
+        7,
+        14
+      ],
+      "note": "Won the 3 March 2026 by-election held after the death of MP Naser Toure Mahama (4 January 2026); sworn in 10 March 2026."
+    },
+    "Ayawaso North": {
+      "name": "Yussif Jajah Issaka",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ayawaso West Wuogon": {
+      "name": "John Setor Dumelo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Anyaa-Sowutuom": {
+      "name": "Emmanuel Tobbin",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Dome-Kwabenya": {
+      "name": "Faustina Elikplim Akurugu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Trobu": {
+      "name": "Gloria Owusu",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bortianor-Ngleshie-Amanfro": {
+      "name": "Felix Akwetey Okle",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Domeabra-Obom": {
+      "name": "Isaac Awuku Yibor",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Amasaman": {
+      "name": "Sedem Kweku Afenyo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Korle Klottey": {
+      "name": "Zanetor Agyeman-Rawlings",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kpone-Katamanso": {
+      "name": "Joseph Akuerteh Tettey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Krowor": {
+      "name": "Agnes Naa Momo Lartey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "La Dadekotopon": {
+      "name": "Rita Naa Odoley Sowah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Abokobi-Madina": {
+      "name": "Francis-Xavier Kojo Sosu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ledzokuku": {
+      "name": "Benjamin Narteh Ayiku",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ningo-Prampram": {
+      "name": "Samuel Nartey George",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Okaikwei North": {
+      "name": "Theresa Lardi Awuni",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Shai-Osudoku": {
+      "name": "Linda Obenewaa Akweley Ocloo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tema Central": {
+      "name": "Charles Forson",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tema East": {
+      "name": "Isaac Ashai Odamtten",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tema West": {
+      "name": "James Enu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Weija": {
+      "name": "Jerry Ahmed Shaib",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bunkpurugu": {
+      "name": "Abed-Nego Lamangin Bandim",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Chereponi": {
+      "name": "Seidu Alhassan Alajor",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nalerigu": {
+      "name": "Nurideen Muhammed Mumuni",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Yagaba-Kubori": {
+      "name": "Mustapha Ussif",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Walewale": {
+      "name": "Abdul Kabiru Tiah Mahama",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Yunyoo": {
+      "name": "Sulemana Alhassan",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Gushegu": {
+      "name": "Alhassan Tampuli Sulemana",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Karaga": {
+      "name": "Mohammed Amin Adam",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kpandai": {
+      "name": "Matthew Nyindam",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        8
+      ],
+      "note": "A High Court annulled the 2024 result in November 2025, but the Supreme Court quashed that ruling on 28 January 2026, so he retains the seat."
+    },
+    "Kumbungu": {
+      "name": "Hamza Adam",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        1,
+        12
+      ]
+    },
+    "Mion": {
+      "name": "Misbahu Mahama Adams",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nanton": {
+      "name": "Abdul-Khaliq Mohammed Sherif",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bimbilla": {
+      "name": "Dominic Bingab Aduna Nitiwul",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Wulensi": {
+      "name": "Stanley Yaw Nandaya",
+      "party": "Independent",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Saboba": {
+      "name": "Joseph Nikpe Bukari",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sagnarigu": {
+      "name": "Issah Atta",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Savelugu": {
+      "name": "Abdul Aziz Fatahiya",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tamale Central": {
+      "name": "Seidu Mahama Alidu",
+      "party": "NDC",
+      "since": "2025-10-21",
+      "sources": [
+        0,
+        3,
+        4
+      ],
+      "note": "Declared elected unopposed in the 2025 by-election after the death of MP Ibrahim Murtala Muhammed (6 August 2025); sworn in 21 October 2025."
+    },
+    "Tamale North": {
+      "name": "Suhuyini Sayibu Alhassan",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tamale South": {
+      "name": "Haruna Iddrisu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tatale-Sanguli": {
+      "name": "Ntebe Ayo William",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tolon": {
+      "name": "Habib Iddrisu",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Yendi": {
+      "name": "Abdul-Fatawu Alhassan",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Zabzugu": {
+      "name": "Alhassan Umar",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Biakoye": {
+      "name": "Jean-Marie Formadi",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Guan": {
+      "name": "Fred Kwesi Agbenyo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Buem": {
+      "name": "Kofi Iddie Adams",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akan": {
+      "name": "Yao Gomado",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Krachi East": {
+      "name": "Nelson Kofi Djabab",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Krachi Nchumuru": {
+      "name": "Solomon Kuyon",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Krachi West": {
+      "name": "Helen Adjoa Ntoso",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nkwanta North": {
+      "name": "John Kwabena Bless Oti",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nkwanta South": {
+      "name": "Geoffrey Kini",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bole": {
+      "name": "Yusif Sulemana",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Yapei-Kusawgu": {
+      "name": "John Abdulai Jinapor",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Salaga South": {
+      "name": "Zuwera Mohammed Ibrahimah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Salaga North": {
+      "name": "Alhassan Mumuni",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Daboya-Mankarigu": {
+      "name": "Shaibu Mahama",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sawla-Tuna-Kalba": {
+      "name": "Andrew Dari Chiwitey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Damongo": {
+      "name": "Samuel Abu Jinapor",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        1,
+        9
+      ]
+    },
+    "Bawku Central": {
+      "name": "Mahama Ayariga",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Zebilla": {
+      "name": "Ebenezer Alumire Ndebilla",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Binduri": {
+      "name": "Issifu Mahmoud",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bolgatanga East": {
+      "name": "Dominic Akuritinga Ayine",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bolgatanga Central": {
+      "name": "Isaac Adongo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bongo": {
+      "name": "Charles Bawaduah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Builsa North": {
+      "name": "James Agalga",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Builsa South": {
+      "name": "Clement Abas Apaak",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Garu": {
+      "name": "Thomas Winsum Anabah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Navrongo Central": {
+      "name": "Simon Akibange Aworigo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Chiana-Paga": {
+      "name": "Nikyema Billa Alamzy",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nabdam": {
+      "name": "Mark Kurt Nawaane",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Pusiga": {
+      "name": "Laadi Ayii Ayamba",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Talensi": {
+      "name": "Daniel Dung Mahama",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tempane": {
+      "name": "Lydia Lamisi Akanvariba",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Daffiama-Bussie-Issa": {
+      "name": "Sebastian Ngmenenso Sandaare",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Jirapa": {
+      "name": "Cletus Seidu Dapilah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Lambussie": {
+      "name": "Titus Kofi Beyuo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Lawra": {
+      "name": "Bede Anwataazumo Ziedeng",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nadowli Kaleo": {
+      "name": "Anthony Mwinkaara Sumah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Nandom": {
+      "name": "Richard Kuuire",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sissala East": {
+      "name": "Mohammed Issah Bataglia",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sissala West": {
+      "name": "Mohammed Adams Sukparu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Wa East": {
+      "name": "Godfred Seidu Jasaw",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Wa Central": {
+      "name": "Abdul-Rashid Hassan Pelpuo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Wa West": {
+      "name": "Peter Lanchene Toobu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Adaklu": {
+      "name": "Kwame Governs Agbodza",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Afadjato South": {
+      "name": "Frank Afriyie",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Agotime-Ziope": {
+      "name": "Charles Akwasi Agbeve",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akatsi North": {
+      "name": "Peter Kwasi Nortsu-Kotoe",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Akatsi South": {
+      "name": "Bernard Ahiafor",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        1
+      ]
+    },
+    "Anlo": {
+      "name": "Richard Kwami Sefe",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Central Tongu": {
+      "name": "Alexander Roosevelt Hottordze",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ho Central": {
+      "name": "Richmond Edem Kofi Kpotosu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ho West": {
+      "name": "Emmanuel Kwasi Bedzrah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        1,
+        10
+      ]
+    },
+    "Hohoe": {
+      "name": "Thomas Worlanyo Tsekpo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Keta": {
+      "name": "Kwame Dzudzorli Gakpey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ketu North": {
+      "name": "Eric Edem Agbana",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ketu South": {
+      "name": "Abla Dzifa Gomashie",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kpando": {
+      "name": "Sebastian Fred Deh",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "North Dayi": {
+      "name": "Joycelyn Quashie",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "North Tongu": {
+      "name": "Samuel Okudzeto Ablakwa",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "South Dayi": {
+      "name": "Rockson-Nelson Etse Kwami Dafeamekpor",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "South Tongu": {
+      "name": "Maxwell Kwame Lukutor",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ahanta West": {
+      "name": "Mavis Kuukua Bissue",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Amenfi Central": {
+      "name": "Joana Gyan Cudjoe",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Amenfi West": {
+      "name": "Eric Afful",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Effia": {
+      "name": "Isaac Boamah-Nyarko",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Kwesimintsim": {
+      "name": "Philip Fiifi Buckman",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Ellembelle": {
+      "name": "Emmanuel Armah-Kofi Buah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Jomoro": {
+      "name": "Dorcas Toffey",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Mpohor": {
+      "name": "Bentil Godfred Henry",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Evalue Ajomoro Gwira": {
+      "name": "Kofi Arko Nokoe",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Prestea-Huni Valley": {
+      "name": "Robert Wisdom Cudjoe",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Essikado-Ketan": {
+      "name": "Grace Ayensu-Danquah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sekondi": {
+      "name": "Blay Nyameke Armah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Takoradi": {
+      "name": "Kwabena Okyere Darko-Mensah",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Shama": {
+      "name": "Emelia Arthur",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Tarkwa-Nsuaem": {
+      "name": "Issah Salifu Taylor",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Amenfi East": {
+      "name": "Nicholas Amankwah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Wassa East": {
+      "name": "Isaac Adjei Mensah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Aowin": {
+      "name": "Oscar Ofori Larbi",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bia East": {
+      "name": "Richard Acheampong",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bia West": {
+      "name": "Tanko Mustapha Amadu",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bibiani-Anhwiaso-Bekwai": {
+      "name": "Bright Asamoah Brefo",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Bodi": {
+      "name": "Sampson Ahi",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Juaboso": {
+      "name": "Kwabena Mintah Akandoh",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sefwi-Akontombra": {
+      "name": "Pious Kwame Nkuah",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    },
+    "Sefwi-Wiawso": {
+      "name": "Kofi Benteh Afful",
+      "party": "NDC",
+      "since": "2025-01-07",
+      "sources": [
+        1,
+        13
+      ]
+    },
+    "Suaman": {
+      "name": "Frederick Addy",
+      "party": "NPP",
+      "since": "2025-01-07",
+      "sources": [
+        0,
+        1
+      ]
+    }
+  },
+  "uncertain": []
+}

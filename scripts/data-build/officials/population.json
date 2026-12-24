@@ -1,0 +1,1578 @@
+{
+  "sources": [
+    {
+      "url": "https://www.citypopulation.de/en/ghana/admin/",
+      "title": "Ghana: Administrative Division - Population Statistics, Charts and Map (citypopulation.de; figures from Ghana Statistical Service, 2021 Population and Housing Census)",
+      "accessed": "2026-12-23"
+    }
+  ],
+  "population": {
+    "asunafo-north": {
+      "value": 150198,
+      "sources": [
+        0
+      ]
+    },
+    "asunafo-south": {
+      "value": 91693,
+      "sources": [
+        0
+      ]
+    },
+    "asutifi-north": {
+      "value": 73556,
+      "sources": [
+        0
+      ]
+    },
+    "asutifi-south": {
+      "value": 68394,
+      "sources": [
+        0
+      ]
+    },
+    "tano-north": {
+      "value": 93608,
+      "sources": [
+        0
+      ]
+    },
+    "tano-south": {
+      "value": 87219,
+      "sources": [
+        0
+      ]
+    },
+    "adansi-akrofuom": {
+      "value": 49291,
+      "sources": [
+        0
+      ]
+    },
+    "adansi-asokwa": {
+      "value": 71844,
+      "sources": [
+        0
+      ]
+    },
+    "adansi-north": {
+      "value": 54155,
+      "sources": [
+        0
+      ]
+    },
+    "adansi-south": {
+      "value": 85200,
+      "sources": [
+        0
+      ]
+    },
+    "afigya-kwabre-north": {
+      "value": 73330,
+      "sources": [
+        0
+      ]
+    },
+    "afigya-kwabre-south": {
+      "value": 234667,
+      "sources": [
+        0
+      ]
+    },
+    "ahafo-ano-north": {
+      "value": 92742,
+      "sources": [
+        0
+      ]
+    },
+    "ahafo-ano-south-east": {
+      "value": 63468,
+      "sources": [
+        0
+      ]
+    },
+    "ahafo-ano-south-west": {
+      "value": 65770,
+      "sources": [
+        0
+      ]
+    },
+    "amansie-central": {
+      "value": 93052,
+      "sources": [
+        0
+      ]
+    },
+    "amansie-south": {
+      "value": 116366,
+      "sources": [
+        0
+      ]
+    },
+    "amansie-west": {
+      "value": 109416,
+      "sources": [
+        0
+      ]
+    },
+    "asante-akim-central": {
+      "value": 91673,
+      "sources": [
+        0
+      ]
+    },
+    "asante-akim-north": {
+      "value": 85788,
+      "sources": [
+        0
+      ]
+    },
+    "asante-akim-south": {
+      "value": 123633,
+      "sources": [
+        0
+      ]
+    },
+    "asokore-mampong": {
+      "value": 191402,
+      "sources": [
+        0
+      ]
+    },
+    "asokwa": {
+      "value": 125642,
+      "sources": [
+        0
+      ]
+    },
+    "atwima-kwanwoma": {
+      "value": 234846,
+      "sources": [
+        0
+      ]
+    },
+    "atwima-mponua": {
+      "value": 155254,
+      "sources": [
+        0
+      ]
+    },
+    "atwima-nwabiagya": {
+      "value": 161893,
+      "sources": [
+        0
+      ]
+    },
+    "atwima-nwabiagya-north": {
+      "value": 155025,
+      "sources": [
+        0
+      ]
+    },
+    "bekwai": {
+      "value": 137967,
+      "sources": [
+        0
+      ]
+    },
+    "bosome-freho": {
+      "value": 62259,
+      "sources": [
+        0
+      ]
+    },
+    "bosomtwe": {
+      "value": 165180,
+      "sources": [
+        0
+      ]
+    },
+    "ejisu": {
+      "value": 180723,
+      "sources": [
+        0
+      ]
+    },
+    "ejura-sekyedumase": {
+      "value": 137672,
+      "sources": [
+        0
+      ]
+    },
+    "juaben": {
+      "value": 63929,
+      "sources": [
+        0
+      ]
+    },
+    "kumasi": {
+      "value": 443981,
+      "sources": [
+        0
+      ]
+    },
+    "kwabre-east": {
+      "value": 296814,
+      "sources": [
+        0
+      ]
+    },
+    "kwadaso": {
+      "value": 154526,
+      "sources": [
+        0
+      ]
+    },
+    "mampong": {
+      "value": 116632,
+      "sources": [
+        0
+      ]
+    },
+    "obuasi-east": {
+      "value": 92401,
+      "sources": [
+        0
+      ]
+    },
+    "obuasi": {
+      "value": 104297,
+      "sources": [
+        0
+      ]
+    },
+    "offinso": {
+      "value": 137272,
+      "sources": [
+        0
+      ]
+    },
+    "offinso-north": {
+      "value": 83440,
+      "sources": [
+        0
+      ]
+    },
+    "oforikrom": {
+      "value": 213126,
+      "sources": [
+        0
+      ]
+    },
+    "old-tafo": {
+      "value": 114368,
+      "sources": [
+        0
+      ]
+    },
+    "sekyere-afram-plains": {
+      "value": 32640,
+      "sources": [
+        0
+      ]
+    },
+    "sekyere-central": {
+      "value": 73228,
+      "sources": [
+        0
+      ]
+    },
+    "sekyere-east": {
+      "value": 74789,
+      "sources": [
+        0
+      ]
+    },
+    "sekyere-kumawu": {
+      "value": 64396,
+      "sources": [
+        0
+      ]
+    },
+    "sekyere-south": {
+      "value": 120076,
+      "sources": [
+        0
+      ]
+    },
+    "suame": {
+      "value": 136290,
+      "sources": [
+        0
+      ]
+    },
+    "banda": {
+      "value": 28179,
+      "sources": [
+        0
+      ]
+    },
+    "berekum-east": {
+      "value": 106252,
+      "sources": [
+        0
+      ]
+    },
+    "berekum-west": {
+      "value": 49464,
+      "sources": [
+        0
+      ]
+    },
+    "dormaa-central": {
+      "value": 112702,
+      "sources": [
+        0
+      ]
+    },
+    "dormaa-east": {
+      "value": 67899,
+      "sources": [
+        0
+      ]
+    },
+    "dormaa-west": {
+      "value": 47913,
+      "sources": [
+        0
+      ]
+    },
+    "jaman-north": {
+      "value": 117909,
+      "sources": [
+        0
+      ]
+    },
+    "jaman-south": {
+      "value": 108388,
+      "sources": [
+        0
+      ]
+    },
+    "sunyani": {
+      "value": 193595,
+      "sources": [
+        0
+      ]
+    },
+    "sunyani-west": {
+      "value": 136022,
+      "sources": [
+        0
+      ]
+    },
+    "tain": {
+      "value": 115568,
+      "sources": [
+        0
+      ]
+    },
+    "wenchi": {
+      "value": 124758,
+      "sources": [
+        0
+      ]
+    },
+    "atebubu-amantin": {
+      "value": 144947,
+      "sources": [
+        0
+      ]
+    },
+    "kintampo-north": {
+      "value": 139508,
+      "sources": [
+        0
+      ]
+    },
+    "kintampo-south": {
+      "value": 89126,
+      "sources": [
+        0
+      ]
+    },
+    "nkoranza-north": {
+      "value": 56468,
+      "sources": [
+        0
+      ]
+    },
+    "nkoranza-south": {
+      "value": 114642,
+      "sources": [
+        0
+      ]
+    },
+    "pru-east": {
+      "value": 101545,
+      "sources": [
+        0
+      ]
+    },
+    "pru-west": {
+      "value": 69383,
+      "sources": [
+        0
+      ]
+    },
+    "sene-east": {
+      "value": 72081,
+      "sources": [
+        0
+      ]
+    },
+    "sene-west": {
+      "value": 69836,
+      "sources": [
+        0
+      ]
+    },
+    "techiman": {
+      "value": 243335,
+      "sources": [
+        0
+      ]
+    },
+    "techiman-north": {
+      "value": 102529,
+      "sources": [
+        0
+      ]
+    },
+    "abura-asebu-kwamankese": {
+      "value": 124465,
+      "sources": [
+        0
+      ]
+    },
+    "agona-east": {
+      "value": 98324,
+      "sources": [
+        0
+      ]
+    },
+    "agona-west": {
+      "value": 136882,
+      "sources": [
+        0
+      ]
+    },
+    "ajumako-enyan-essiam": {
+      "value": 120586,
+      "sources": [
+        0
+      ]
+    },
+    "asikuma-odoben-brakwa": {
+      "value": 126993,
+      "sources": [
+        0
+      ]
+    },
+    "assin-central": {
+      "value": 88753,
+      "sources": [
+        0
+      ]
+    },
+    "assin-north": {
+      "value": 80539,
+      "sources": [
+        0
+      ]
+    },
+    "assin-south": {
+      "value": 105995,
+      "sources": [
+        0
+      ]
+    },
+    "awutu-senya-east": {
+      "value": 236527,
+      "sources": [
+        0
+      ]
+    },
+    "awutu-senya-west": {
+      "value": 161460,
+      "sources": [
+        0
+      ]
+    },
+    "cape-coast": {
+      "value": 189925,
+      "sources": [
+        0
+      ]
+    },
+    "effutu": {
+      "value": 107798,
+      "sources": [
+        0
+      ]
+    },
+    "ekumfi": {
+      "value": 56741,
+      "sources": [
+        0
+      ]
+    },
+    "gomoa-central": {
+      "value": 83610,
+      "sources": [
+        0
+      ]
+    },
+    "gomoa-east": {
+      "value": 308697,
+      "sources": [
+        0
+      ]
+    },
+    "gomoa-west": {
+      "value": 129512,
+      "sources": [
+        0
+      ]
+    },
+    "komenda-edina-eguafo-abirem": {
+      "value": 166017,
+      "sources": [
+        0
+      ]
+    },
+    "mfantsiman": {
+      "value": 168905,
+      "sources": [
+        0
+      ]
+    },
+    "twifo-atti-morkwa": {
+      "value": 100851,
+      "sources": [
+        0
+      ]
+    },
+    "twifo-heman-lower-denkyira": {
+      "value": 66075,
+      "sources": [
+        0
+      ]
+    },
+    "upper-denkyira-east": {
+      "value": 110141,
+      "sources": [
+        0
+      ]
+    },
+    "upper-denkyira-west": {
+      "value": 91025,
+      "sources": [
+        0
+      ]
+    },
+    "abuakwa-north": {
+      "value": 91297,
+      "sources": [
+        0
+      ]
+    },
+    "abuakwa-south": {
+      "value": 73949,
+      "sources": [
+        0
+      ]
+    },
+    "achiase": {
+      "value": 56348,
+      "sources": [
+        0
+      ]
+    },
+    "akuapim-north": {
+      "value": 105315,
+      "sources": [
+        0
+      ]
+    },
+    "akuapim-south": {
+      "value": 76922,
+      "sources": [
+        0
+      ]
+    },
+    "akyemansa": {
+      "value": 91038,
+      "sources": [
+        0
+      ]
+    },
+    "asene-manso-akroso": {
+      "value": 77498,
+      "sources": [
+        0
+      ]
+    },
+    "asuogyaman": {
+      "value": 101256,
+      "sources": [
+        0
+      ]
+    },
+    "atiwa-east": {
+      "value": 64647,
+      "sources": [
+        0
+      ]
+    },
+    "atiwa-west": {
+      "value": 61219,
+      "sources": [
+        0
+      ]
+    },
+    "ayensuano": {
+      "value": 94594,
+      "sources": [
+        0
+      ]
+    },
+    "birim-central": {
+      "value": 76302,
+      "sources": [
+        0
+      ]
+    },
+    "birim-north": {
+      "value": 82669,
+      "sources": [
+        0
+      ]
+    },
+    "birim-south": {
+      "value": 35654,
+      "sources": [
+        0
+      ]
+    },
+    "denkyembour": {
+      "value": 77029,
+      "sources": [
+        0
+      ]
+    },
+    "fanteakwa-north": {
+      "value": 56987,
+      "sources": [
+        0
+      ]
+    },
+    "fanteakwa-south": {
+      "value": 54634,
+      "sources": [
+        0
+      ]
+    },
+    "kwaebibirem": {
+      "value": 121698,
+      "sources": [
+        0
+      ]
+    },
+    "kwahu-afram-plains-north": {
+      "value": 66555,
+      "sources": [
+        0
+      ]
+    },
+    "kwahu-afram-plains-south": {
+      "value": 74002,
+      "sources": [
+        0
+      ]
+    },
+    "kwahu-east": {
+      "value": 79726,
+      "sources": [
+        0
+      ]
+    },
+    "kwahu-south": {
+      "value": 80358,
+      "sources": [
+        0
+      ]
+    },
+    "kwahu-west": {
+      "value": 145429,
+      "sources": [
+        0
+      ]
+    },
+    "lower-manya-krobo": {
+      "value": 121478,
+      "sources": [
+        0
+      ]
+    },
+    "new-juaben-north": {
+      "value": 93201,
+      "sources": [
+        0
+      ]
+    },
+    "new-juaben-south": {
+      "value": 125256,
+      "sources": [
+        0
+      ]
+    },
+    "nsawam-adoagyiri": {
+      "value": 155597,
+      "sources": [
+        0
+      ]
+    },
+    "okere": {
+      "value": 51675,
+      "sources": [
+        0
+      ]
+    },
+    "suhum": {
+      "value": 126403,
+      "sources": [
+        0
+      ]
+    },
+    "upper-manya-krobo": {
+      "value": 70676,
+      "sources": [
+        0
+      ]
+    },
+    "upper-west-akim": {
+      "value": 93391,
+      "sources": [
+        0
+      ]
+    },
+    "west-akim": {
+      "value": 120145,
+      "sources": [
+        0
+      ]
+    },
+    "yilo-krobo": {
+      "value": 122705,
+      "sources": [
+        0
+      ]
+    },
+    "ablekuma-central": {
+      "value": 169145,
+      "sources": [
+        0
+      ]
+    },
+    "ablekuma-north": {
+      "value": 159208,
+      "sources": [
+        0
+      ]
+    },
+    "ablekuma-west": {
+      "value": 153490,
+      "sources": [
+        0
+      ]
+    },
+    "accra": {
+      "value": 284124,
+      "sources": [
+        0
+      ]
+    },
+    "ada-east": {
+      "value": 76411,
+      "sources": [
+        0
+      ]
+    },
+    "ada-west": {
+      "value": 76087,
+      "sources": [
+        0
+      ]
+    },
+    "adenta": {
+      "value": 237546,
+      "sources": [
+        0
+      ]
+    },
+    "ashaiman": {
+      "value": 208060,
+      "sources": [
+        0
+      ]
+    },
+    "ayawaso-central": {
+      "value": 94831,
+      "sources": [
+        0
+      ]
+    },
+    "ayawaso-east": {
+      "value": 53004,
+      "sources": [
+        0
+      ]
+    },
+    "ayawaso-north": {
+      "value": 63386,
+      "sources": [
+        0
+      ]
+    },
+    "ayawaso-west-wuogon": {
+      "value": 75303,
+      "sources": [
+        0
+      ]
+    },
+    "ga-central": {
+      "value": 332232,
+      "sources": [
+        0
+      ]
+    },
+    "ga-east": {
+      "value": 283379,
+      "sources": [
+        0
+      ]
+    },
+    "ga-north": {
+      "value": 235292,
+      "sources": [
+        0
+      ]
+    },
+    "ga-south": {
+      "value": 350121,
+      "sources": [
+        0
+      ]
+    },
+    "ga-west": {
+      "value": 314299,
+      "sources": [
+        0
+      ]
+    },
+    "korle-klottey": {
+      "value": 68633,
+      "sources": [
+        0
+      ]
+    },
+    "kpone-katamanso": {
+      "value": 417334,
+      "sources": [
+        0
+      ]
+    },
+    "krowor": {
+      "value": 143012,
+      "sources": [
+        0
+      ]
+    },
+    "la-dade-kotopon": {
+      "value": 140264,
+      "sources": [
+        0
+      ]
+    },
+    "la-nkwantanang-madina": {
+      "value": 244676,
+      "sources": [
+        0
+      ]
+    },
+    "ledzokuku": {
+      "value": 217304,
+      "sources": [
+        0
+      ]
+    },
+    "ningo-prampram": {
+      "value": 204673,
+      "sources": [
+        0
+      ]
+    },
+    "okaikwei-north": {
+      "value": 160446,
+      "sources": [
+        0
+      ]
+    },
+    "shai-osudoku": {
+      "value": 105610,
+      "sources": [
+        0
+      ]
+    },
+    "tema": {
+      "value": 177924,
+      "sources": [
+        0
+      ]
+    },
+    "tema-west": {
+      "value": 196224,
+      "sources": [
+        0
+      ]
+    },
+    "weija-gbawe": {
+      "value": 213674,
+      "sources": [
+        0
+      ]
+    },
+    "bunkpurugu-nyankpanduri": {
+      "value": 82384,
+      "sources": [
+        0
+      ]
+    },
+    "chereponi": {
+      "value": 87176,
+      "sources": [
+        0
+      ]
+    },
+    "east-mamprusi": {
+      "value": 188006,
+      "sources": [
+        0
+      ]
+    },
+    "mamprugu-moagduri": {
+      "value": 68746,
+      "sources": [
+        0
+      ]
+    },
+    "west-mamprusi": {
+      "value": 175755,
+      "sources": [
+        0
+      ]
+    },
+    "yunyoo-nasuan": {
+      "value": 56879,
+      "sources": [
+        0
+      ]
+    },
+    "gushegu": {
+      "value": 153965,
+      "sources": [
+        0
+      ]
+    },
+    "karaga": {
+      "value": 114225,
+      "sources": [
+        0
+      ]
+    },
+    "kpandai": {
+      "value": 126213,
+      "sources": [
+        0
+      ]
+    },
+    "kumbungu": {
+      "value": 110586,
+      "sources": [
+        0
+      ]
+    },
+    "mion": {
+      "value": 94930,
+      "sources": [
+        0
+      ]
+    },
+    "nanton": {
+      "value": 50767,
+      "sources": [
+        0
+      ]
+    },
+    "nanumba-north": {
+      "value": 188680,
+      "sources": [
+        0
+      ]
+    },
+    "nanumba-south": {
+      "value": 106374,
+      "sources": [
+        0
+      ]
+    },
+    "saboba": {
+      "value": 95683,
+      "sources": [
+        0
+      ]
+    },
+    "sagnarigu": {
+      "value": 341711,
+      "sources": [
+        0
+      ]
+    },
+    "savelugu": {
+      "value": 122888,
+      "sources": [
+        0
+      ]
+    },
+    "tamale": {
+      "value": 374744,
+      "sources": [
+        0
+      ]
+    },
+    "tatale-sanguli": {
+      "value": 74805,
+      "sources": [
+        0
+      ]
+    },
+    "tolon": {
+      "value": 118101,
+      "sources": [
+        0
+      ]
+    },
+    "yendi": {
+      "value": 154421,
+      "sources": [
+        0
+      ]
+    },
+    "zabzugu": {
+      "value": 82846,
+      "sources": [
+        0
+      ]
+    },
+    "biakoye": {
+      "value": 71827,
+      "sources": [
+        0
+      ]
+    },
+    "guan": {
+      "value": 28238,
+      "sources": [
+        0
+      ]
+    },
+    "jasikan": {
+      "value": 59695,
+      "sources": [
+        0
+      ]
+    },
+    "kadjebi": {
+      "value": 73959,
+      "sources": [
+        0
+      ]
+    },
+    "krachi-east": {
+      "value": 110435,
+      "sources": [
+        0
+      ]
+    },
+    "krachi-nchumuru": {
+      "value": 79934,
+      "sources": [
+        0
+      ]
+    },
+    "krachi-west": {
+      "value": 61128,
+      "sources": [
+        0
+      ]
+    },
+    "nkwanta-north": {
+      "value": 126096,
+      "sources": [
+        0
+      ]
+    },
+    "nkwanta-south": {
+      "value": 135936,
+      "sources": [
+        0
+      ]
+    },
+    "bole": {
+      "value": 115800,
+      "sources": [
+        0
+      ]
+    },
+    "central-gonja": {
+      "value": 142762,
+      "sources": [
+        0
+      ]
+    },
+    "east-gonja": {
+      "value": 117755,
+      "sources": [
+        0
+      ]
+    },
+    "north-east-gonja": {
+      "value": 39404,
+      "sources": [
+        0
+      ]
+    },
+    "north-gonja": {
+      "value": 61432,
+      "sources": [
+        0
+      ]
+    },
+    "sawla-tuna-kalba": {
+      "value": 112664,
+      "sources": [
+        0
+      ]
+    },
+    "west-gonja": {
+      "value": 63449,
+      "sources": [
+        0
+      ]
+    },
+    "bawku": {
+      "value": 119458,
+      "sources": [
+        0
+      ]
+    },
+    "bawku-west": {
+      "value": 144189,
+      "sources": [
+        0
+      ]
+    },
+    "binduri": {
+      "value": 76679,
+      "sources": [
+        0
+      ]
+    },
+    "bolgatanga-east": {
+      "value": 38824,
+      "sources": [
+        0
+      ]
+    },
+    "bolgatanga": {
+      "value": 139864,
+      "sources": [
+        0
+      ]
+    },
+    "bongo": {
+      "value": 120254,
+      "sources": [
+        0
+      ]
+    },
+    "builsa-north": {
+      "value": 56571,
+      "sources": [
+        0
+      ]
+    },
+    "builsa-south": {
+      "value": 36575,
+      "sources": [
+        0
+      ]
+    },
+    "garu": {
+      "value": 71774,
+      "sources": [
+        0
+      ]
+    },
+    "kassena-nankana": {
+      "value": 99895,
+      "sources": [
+        0
+      ]
+    },
+    "kassena-nankana-west": {
+      "value": 90735,
+      "sources": [
+        0
+      ]
+    },
+    "nabdam": {
+      "value": 51861,
+      "sources": [
+        0
+      ]
+    },
+    "pusiga": {
+      "value": 80533,
+      "sources": [
+        0
+      ]
+    },
+    "talensi": {
+      "value": 87021,
+      "sources": [
+        0
+      ]
+    },
+    "tempane": {
+      "value": 86993,
+      "sources": [
+        0
+      ]
+    },
+    "daffiama-bussie-issa": {
+      "value": 38754,
+      "sources": [
+        0
+      ]
+    },
+    "jirapa": {
+      "value": 91279,
+      "sources": [
+        0
+      ]
+    },
+    "lambussie-karni": {
+      "value": 51118,
+      "sources": [
+        0
+      ]
+    },
+    "lawra": {
+      "value": 58433,
+      "sources": [
+        0
+      ]
+    },
+    "nadowli-kaleo": {
+      "value": 77057,
+      "sources": [
+        0
+      ]
+    },
+    "nandom": {
+      "value": 51328,
+      "sources": [
+        0
+      ]
+    },
+    "sissala-east": {
+      "value": 80619,
+      "sources": [
+        0
+      ]
+    },
+    "sissala-west": {
+      "value": 63828,
+      "sources": [
+        0
+      ]
+    },
+    "wa-east": {
+      "value": 91457,
+      "sources": [
+        0
+      ]
+    },
+    "wa": {
+      "value": 200672,
+      "sources": [
+        0
+      ]
+    },
+    "wa-west": {
+      "value": 96957,
+      "sources": [
+        0
+      ]
+    },
+    "adaklu": {
+      "value": 38649,
+      "sources": [
+        0
+      ]
+    },
+    "afadzato-south": {
+      "value": 73146,
+      "sources": [
+        0
+      ]
+    },
+    "agotime-ziope": {
+      "value": 39553,
+      "sources": [
+        0
+      ]
+    },
+    "akatsi-north": {
+      "value": 32541,
+      "sources": [
+        0
+      ]
+    },
+    "akatsi-south": {
+      "value": 92494,
+      "sources": [
+        0
+      ]
+    },
+    "anloga": {
+      "value": 94895,
+      "sources": [
+        0
+      ]
+    },
+    "central-tongu": {
+      "value": 83803,
+      "sources": [
+        0
+      ]
+    },
+    "ho": {
+      "value": 180420,
+      "sources": [
+        0
+      ]
+    },
+    "ho-west": {
+      "value": 82886,
+      "sources": [
+        0
+      ]
+    },
+    "hohoe": {
+      "value": 114472,
+      "sources": [
+        0
+      ]
+    },
+    "keta": {
+      "value": 78862,
+      "sources": [
+        0
+      ]
+    },
+    "ketu-north": {
+      "value": 114846,
+      "sources": [
+        0
+      ]
+    },
+    "ketu-south": {
+      "value": 253122,
+      "sources": [
+        0
+      ]
+    },
+    "kpando": {
+      "value": 58552,
+      "sources": [
+        0
+      ]
+    },
+    "north-dayi": {
+      "value": 39268,
+      "sources": [
+        0
+      ]
+    },
+    "north-tongu": {
+      "value": 110891,
+      "sources": [
+        0
+      ]
+    },
+    "south-dayi": {
+      "value": 57526,
+      "sources": [
+        0
+      ]
+    },
+    "south-tongu": {
+      "value": 113114,
+      "sources": [
+        0
+      ]
+    },
+    "ahanta-west": {
+      "value": 153140,
+      "sources": [
+        0
+      ]
+    },
+    "amenfi-central": {
+      "value": 119117,
+      "sources": [
+        0
+      ]
+    },
+    "amenfi-west": {
+      "value": 129882,
+      "sources": [
+        0
+      ]
+    },
+    "effia-kwesimintsim": {
+      "value": 173975,
+      "sources": [
+        0
+      ]
+    },
+    "ellembelle": {
+      "value": 120893,
+      "sources": [
+        0
+      ]
+    },
+    "jomoro": {
+      "value": 126576,
+      "sources": [
+        0
+      ]
+    },
+    "mpohor": {
+      "value": 52473,
+      "sources": [
+        0
+      ]
+    },
+    "nzema-east": {
+      "value": 94621,
+      "sources": [
+        0
+      ]
+    },
+    "prestea-huni-valley": {
+      "value": 229301,
+      "sources": [
+        0
+      ]
+    },
+    "sekondi-takoradi": {
+      "value": 245382,
+      "sources": [
+        0
+      ]
+    },
+    "shama": {
+      "value": 117224,
+      "sources": [
+        0
+      ]
+    },
+    "tarkwa-nsuaem": {
+      "value": 218664,
+      "sources": [
+        0
+      ]
+    },
+    "wassa-amenfi-east": {
+      "value": 179696,
+      "sources": [
+        0
+      ]
+    },
+    "wassa-east": {
+      "value": 99641,
+      "sources": [
+        0
+      ]
+    },
+    "aowin": {
+      "value": 129721,
+      "sources": [
+        0
+      ]
+    },
+    "bia-east": {
+      "value": 53073,
+      "sources": [
+        0
+      ]
+    },
+    "bia-west": {
+      "value": 115881,
+      "sources": [
+        0
+      ]
+    },
+    "bibiani-anhwiaso-bekwai": {
+      "value": 167971,
+      "sources": [
+        0
+      ]
+    },
+    "bodi": {
+      "value": 65748,
+      "sources": [
+        0
+      ]
+    },
+    "juaboso": {
+      "value": 88814,
+      "sources": [
+        0
+      ]
+    },
+    "sefwi-akontombra": {
+      "value": 70225,
+      "sources": [
+        0
+      ]
+    },
+    "sefwi-wiawso": {
+      "value": 151220,
+      "sources": [
+        0
+      ]
+    },
+    "suaman": {
+      "value": 38268,
+      "sources": [
+        0
+      ]
+    }
+  },
+  "skipped": []
+}

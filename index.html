@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghana Constituency Explorer</title>
+  <meta name="description" content="Find the parliamentary constituencies and MMDAs (Metropolitan, Municipal and District Assemblies) in each of Ghana's 16 regions.">
+  <meta name="theme-color" content="#006b3f">
+  <script>
+    /* dark mode before first paint (same rule as src/hooks/useTheme.ts) */
+    (function () {
+      var t; try { t = localStorage.getItem('gh-theme'); } catch (e) {}
+      var dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+      var h = document.documentElement;
+      if (dark) h.classList.add('dark');
+      h.style.colorScheme = dark ? 'dark' : 'light';
+      if (dark) document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0b1220');
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,2752 @@
+{
+ "meta": {
+  "title": "Ghana: Regions, MMDAs and Parliamentary Constituencies",
+  "sources": [
+   "Electoral Commission of Ghana constituency list (2024 general election, 276 seats)",
+   "Wikipedia: List of parliamentary constituencies of Ghana",
+   "OCHA HDX cod-ab-gha administrative boundaries"
+  ],
+  "notes": [
+   "Guan District (Oti, created 2021) has no boundary polygon in the source data."
+  ]
+ },
+ "regions": [
+  {
+   "id": "ahafo",
+   "name": "Ahafo",
+   "capital": "Goaso",
+   "mmdas": [
+    {
+     "id": "asunafo-north",
+     "name": "Asunafo North Municipal",
+     "type": "Municipal",
+     "capital": "Goaso",
+     "constituencies": [
+      "Asunafo North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asunafo-south",
+     "name": "Asunafo South",
+     "type": "District",
+     "capital": "Kukuom",
+     "constituencies": [
+      "Asunafo South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asutifi-north",
+     "name": "Asutifi North",
+     "type": "District",
+     "capital": "Kenyasi",
+     "constituencies": [
+      "Asutifi North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asutifi-south",
+     "name": "Asutifi South",
+     "type": "District",
+     "capital": "Hwidiem",
+     "constituencies": [
+      "Asutifi South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tano-north",
+     "name": "Tano North Municipal",
+     "type": "Municipal",
+     "capital": "Duayaw Nkwanta",
+     "constituencies": [
+      "Tano North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tano-south",
+     "name": "Tano South Municipal",
+     "type": "Municipal",
+     "capital": "Bechem",
+     "constituencies": [
+      "Tano South"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "ashanti",
+   "name": "Ashanti",
+   "capital": "Kumasi",
+   "mmdas": [
+    {
+     "id": "adansi-akrofuom",
+     "name": "Adansi Akrofuom",
+     "type": "District",
+     "capital": "Akrofuom",
+     "constituencies": [
+      "Akrofuom"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "adansi-asokwa",
+     "name": "Adansi Asokwa",
+     "type": "District",
+     "capital": "Adansi Asokwa",
+     "constituencies": [
+      "Adansi-Asokwa"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "adansi-north",
+     "name": "Adansi North",
+     "type": "District",
+     "capital": "Fomena",
+     "constituencies": [
+      "Fomena"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "adansi-south",
+     "name": "Adansi South",
+     "type": "District",
+     "capital": "New Edubiase",
+     "constituencies": [
+      "New Edubiase"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "afigya-kwabre-north",
+     "name": "Afigya Kwabre North",
+     "type": "District",
+     "capital": "Boamang",
+     "constituencies": [
+      "Afigya Kwabre North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "afigya-kwabre-south",
+     "name": "Afigya Kwabre South",
+     "type": "District",
+     "capital": "Kodie",
+     "constituencies": [
+      "Afigya Kwabre South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ahafo-ano-north",
+     "name": "Ahafo Ano North Municipal",
+     "type": "Municipal",
+     "capital": "Tepa",
+     "constituencies": [
+      "Ahafo Ano North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ahafo-ano-south-east",
+     "name": "Ahafo Ano South East",
+     "type": "District",
+     "capital": "Adugyama",
+     "constituencies": [
+      "Ahafo Ano South East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ahafo-ano-south-west",
+     "name": "Ahafo Ano South West",
+     "type": "District",
+     "capital": "Mankranso",
+     "constituencies": [
+      "Ahafo Ano South West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "amansie-central",
+     "name": "Amansie Central",
+     "type": "District",
+     "capital": "Jacobu",
+     "constituencies": [
+      "Odotobri"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "amansie-south",
+     "name": "Amansie South",
+     "type": "District",
+     "capital": "Manso Adubia",
+     "constituencies": [
+      "Manso Edubia"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "amansie-west",
+     "name": "Amansie West",
+     "type": "District",
+     "capital": "Manso Nkwanta",
+     "constituencies": [
+      "Manso Nkwanta"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asante-akim-central",
+     "name": "Asante Akim Central Municipal",
+     "type": "Municipal",
+     "capital": "Konongo",
+     "constituencies": [
+      "Asante Akim Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asante-akim-north",
+     "name": "Asante Akim North",
+     "type": "District",
+     "capital": "Agogo",
+     "constituencies": [
+      "Asante Akim North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asante-akim-south",
+     "name": "Asante Akim South Municipal",
+     "type": "Municipal",
+     "capital": "Juaso",
+     "constituencies": [
+      "Asante Akim South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asokore-mampong",
+     "name": "Asokore Mampong",
+     "type": "District",
+     "capital": "Asokore Mampong",
+     "constituencies": [
+      "Asawase"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asokwa",
+     "name": "Asokwa Municipal",
+     "type": "Municipal",
+     "capital": "Asokwa",
+     "constituencies": [
+      "Asokwa"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "atwima-kwanwoma",
+     "name": "Atwima Kwanwoma",
+     "type": "District",
+     "capital": "Twedie",
+     "constituencies": [
+      "Atwima-Kwanwoma"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "atwima-mponua",
+     "name": "Atwima Mponua",
+     "type": "District",
+     "capital": "Nyinahin",
+     "constituencies": [
+      "Atwima Mponua"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "atwima-nwabiagya",
+     "name": "Atwima Nwabiagya Municipal",
+     "type": "Municipal",
+     "capital": "Nkawie",
+     "constituencies": [
+      "Atwima-Nwabiagya South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "atwima-nwabiagya-north",
+     "name": "Atwima Nwabiagya North",
+     "type": "District",
+     "capital": "Barekese",
+     "constituencies": [
+      "Atwima-Nwabiagya North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bekwai",
+     "name": "Bekwai Municipal",
+     "type": "Municipal",
+     "capital": "Bekwai",
+     "constituencies": [
+      "Bekwai"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bosome-freho",
+     "name": "Bosome Freho",
+     "type": "District",
+     "capital": "Asiwa",
+     "constituencies": [
+      "Bosome-Freho"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bosomtwe",
+     "name": "Bosomtwe",
+     "type": "District",
+     "capital": "Kuntanase",
+     "constituencies": [
+      "Bosomtwe"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ejisu",
+     "name": "Ejisu Municipal",
+     "type": "Municipal",
+     "capital": "Ejisu",
+     "constituencies": [
+      "Ejisu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ejura-sekyedumase",
+     "name": "Ejura Sekyedumase Municipal",
+     "type": "Municipal",
+     "capital": "Ejura",
+     "constituencies": [
+      "Ejura-Sekyedumase"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "juaben",
+     "name": "Juaben Municipal",
+     "type": "Municipal",
+     "capital": "Juaben",
+     "constituencies": [
+      "Juaben"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kumasi",
+     "name": "Kumasi Metropolitan",
+     "type": "Metropolitan",
+     "capital": "Kumasi",
+     "constituencies": [
+      "Bantama",
+      "Manhyia North",
+      "Manhyia South",
+      "Nhyiaeso",
+      "Subin"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kwabre-east",
+     "name": "Kwabre East Municipal",
+     "type": "Municipal",
+     "capital": "Mamponteng",
+     "constituencies": [
+      "Kwabre East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kwadaso",
+     "name": "Kwadaso Municipal",
+     "type": "Municipal",
+     "capital": "Kwadaso",
+     "constituencies": [
+      "Kwadaso"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "mampong",
+     "name": "Mampong Municipal",
+     "type": "Municipal",
+     "capital": "Mampong",
+     "constituencies": [
+      "Mampong"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "obuasi-east",
+     "name": "Obuasi East Municipal",
+     "type": "Municipal",
+     "capital": "Tutuka",
+     "constituencies": [
+      "Obuasi East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "obuasi",
+     "name": "Obuasi Municipal",
+     "type": "Municipal",
+     "capital": "Obuasi",
+     "constituencies": [
+      "Obuasi West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "offinso",
+     "name": "Offinso Municipal",
+     "type": "Municipal",
+     "capital": "Offinso",
+     "constituencies": [
+      "Offinso South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "offinso-north",
+     "name": "Offinso North",
+     "type": "District",
+     "capital": "Akomadan",
+     "constituencies": [
+      "Offinso North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "oforikrom",
+     "name": "Oforikrom Municipal",
+     "type": "Municipal",
+     "capital": "Oforikrom",
+     "constituencies": [
+      "Oforikrom"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "old-tafo",
+     "name": "Old Tafo Municipal",
+     "type": "Municipal",
+     "capital": "Old Tafo",
+     "constituencies": [
+      "Old Tafo"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sekyere-afram-plains",
+     "name": "Sekyere Afram Plains",
+     "type": "District",
+     "capital": "Drobonso",
+     "constituencies": [
+      "Sekyere Afram Plains"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sekyere-central",
+     "name": "Sekyere Central",
+     "type": "District",
+     "capital": "Nsuta",
+     "constituencies": [
+      "Nsuta-Kwamang-Beposo"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sekyere-east",
+     "name": "Sekyere East",
+     "type": "District",
+     "capital": "Effiduase",
+     "constituencies": [
+      "Effiduase-Asokore"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sekyere-kumawu",
+     "name": "Sekyere Kumawu",
+     "type": "District",
+     "capital": "Kumawu",
+     "constituencies": [
+      "Kumawu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sekyere-south",
+     "name": "Sekyere South",
+     "type": "District",
+     "capital": "Agona",
+     "constituencies": [
+      "Afigya Sekyere East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "suame",
+     "name": "Suame Municipal",
+     "type": "Municipal",
+     "capital": "Suame",
+     "constituencies": [
+      "Suame"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "bono",
+   "name": "Bono",
+   "capital": "Sunyani",
+   "mmdas": [
+    {
+     "id": "banda",
+     "name": "Banda",
+     "type": "District",
+     "capital": "Banda Ahenkro",
+     "constituencies": [
+      "Banda Ahenkro"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "berekum-east",
+     "name": "Berekum East Municipal",
+     "type": "Municipal",
+     "capital": "Berekum",
+     "constituencies": [
+      "Berekum East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "berekum-west",
+     "name": "Berekum West",
+     "type": "District",
+     "capital": "Jinijini",
+     "constituencies": [
+      "Berekum West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "dormaa-central",
+     "name": "Dormaa Central Municipal",
+     "type": "Municipal",
+     "capital": "Dormaa Ahenkro",
+     "constituencies": [
+      "Dormaa Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "dormaa-east",
+     "name": "Dormaa East",
+     "type": "District",
+     "capital": "Wamfie",
+     "constituencies": [
+      "Dormaa East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "dormaa-west",
+     "name": "Dormaa West",
+     "type": "District",
+     "capital": "Nkrankwanta",
+     "constituencies": [
+      "Dormaa West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "jaman-north",
+     "name": "Jaman North",
+     "type": "District",
+     "capital": "Sampa",
+     "constituencies": [
+      "Jaman North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "jaman-south",
+     "name": "Jaman South Municipal",
+     "type": "Municipal",
+     "capital": "Drobo",
+     "constituencies": [
+      "Jaman South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sunyani",
+     "name": "Sunyani Municipal",
+     "type": "Municipal",
+     "capital": "Sunyani",
+     "constituencies": [
+      "Sunyani East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sunyani-west",
+     "name": "Sunyani West",
+     "type": "District",
+     "capital": "Odumase",
+     "constituencies": [
+      "Sunyani West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tain",
+     "name": "Tain",
+     "type": "District",
+     "capital": "Nsawkaw",
+     "constituencies": [
+      "Tain"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "wenchi",
+     "name": "Wenchi Municipal",
+     "type": "Municipal",
+     "capital": "Wenchi",
+     "constituencies": [
+      "Wenchi"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "bono-east",
+   "name": "Bono East",
+   "capital": "Techiman",
+   "mmdas": [
+    {
+     "id": "atebubu-amantin",
+     "name": "Atebubu-Amantin Municipal",
+     "type": "Municipal",
+     "capital": "Atebubu",
+     "constituencies": [
+      "Atebubu-Amantin"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kintampo-north",
+     "name": "Kintampo North Municipal",
+     "type": "Municipal",
+     "capital": "Kintampo",
+     "constituencies": [
+      "Kintampo North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kintampo-south",
+     "name": "Kintampo South",
+     "type": "District",
+     "capital": "Jema",
+     "constituencies": [
+      "Kintampo South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nkoranza-north",
+     "name": "Nkoranza North",
+     "type": "District",
+     "capital": "Busunya",
+     "constituencies": [
+      "Nkoranza North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nkoranza-south",
+     "name": "Nkoranza South Municipal",
+     "type": "Municipal",
+     "capital": "Nkoranza",
+     "constituencies": [
+      "Nkoranza South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "pru-east",
+     "name": "Pru East",
+     "type": "District",
+     "capital": "Yeji",
+     "constituencies": [
+      "Pru East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "pru-west",
+     "name": "Pru West",
+     "type": "District",
+     "capital": "Prang",
+     "constituencies": [
+      "Pru West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sene-east",
+     "name": "Sene East",
+     "type": "District",
+     "capital": "Kajaji",
+     "constituencies": [
+      "Sene East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sene-west",
+     "name": "Sene West",
+     "type": "District",
+     "capital": "Kwame Danso",
+     "constituencies": [
+      "Sene West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "techiman",
+     "name": "Techiman Municipal",
+     "type": "Municipal",
+     "capital": "Techiman",
+     "constituencies": [
+      "Techiman South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "techiman-north",
+     "name": "Techiman North",
+     "type": "District",
+     "capital": "Tuobodom",
+     "constituencies": [
+      "Techiman North"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "central",
+   "name": "Central",
+   "capital": "Cape Coast",
+   "mmdas": [
+    {
+     "id": "abura-asebu-kwamankese",
+     "name": "Abura Asebu Kwamankese",
+     "type": "District",
+     "capital": "Abura-Dunkwa",
+     "constituencies": [
+      "Abura-Asebu-Kwamankese"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "agona-east",
+     "name": "Agona East",
+     "type": "District",
+     "capital": "Nsaba",
+     "constituencies": [
+      "Agona East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "agona-west",
+     "name": "Agona West Municipal",
+     "type": "Municipal",
+     "capital": "Agona Swedru",
+     "constituencies": [
+      "Agona West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ajumako-enyan-essiam",
+     "name": "Ajumako Enyan Essiam",
+     "type": "District",
+     "capital": "Ajumako",
+     "constituencies": [
+      "Ajumako-Enyan-Essiam"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asikuma-odoben-brakwa",
+     "name": "Asikuma Odoben Brakwa",
+     "type": "District",
+     "capital": "Breman Asikuma",
+     "constituencies": [
+      "Asikuma-Odoben-Brakwa"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "assin-central",
+     "name": "Assin Central Municipal",
+     "type": "Municipal",
+     "capital": "Assin Foso",
+     "constituencies": [
+      "Assin Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "assin-north",
+     "name": "Assin North",
+     "type": "District",
+     "capital": "Assin Bereku",
+     "constituencies": [
+      "Assin North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "assin-south",
+     "name": "Assin South",
+     "type": "District",
+     "capital": "Nsuaem Kyekyewere",
+     "constituencies": [
+      "Assin South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "awutu-senya-east",
+     "name": "Awutu Senya East Municipal",
+     "type": "Municipal",
+     "capital": "Kasoa",
+     "constituencies": [
+      "Awutu-Senya East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "awutu-senya-west",
+     "name": "Awutu Senya West",
+     "type": "District",
+     "capital": "Awutu Breku",
+     "constituencies": [
+      "Awutu-Senya West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "cape-coast",
+     "name": "Cape Coast Metropolitan",
+     "type": "Metropolitan",
+     "capital": "Cape Coast",
+     "constituencies": [
+      "Cape Coast North",
+      "Cape Coast South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "effutu",
+     "name": "Effutu Municipal",
+     "type": "Municipal",
+     "capital": "Winneba",
+     "constituencies": [
+      "Effutu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ekumfi",
+     "name": "Ekumfi",
+     "type": "District",
+     "capital": "Essarkyir",
+     "constituencies": [
+      "Ekumfi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "gomoa-central",
+     "name": "Gomoa Central",
+     "type": "District",
+     "capital": "Afransi",
+     "constituencies": [
+      "Gomoa Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "gomoa-east",
+     "name": "Gomoa East",
+     "type": "District",
+     "capital": "Potsin",
+     "constituencies": [
+      "Gomoa East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "gomoa-west",
+     "name": "Gomoa West",
+     "type": "District",
+     "capital": "Apam",
+     "constituencies": [
+      "Gomoa West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "komenda-edina-eguafo-abirem",
+     "name": "Komenda-Edina-Eguafo-Abirem Municipal",
+     "type": "Municipal",
+     "capital": "Elmina",
+     "constituencies": [
+      "Komenda-Edina-Eguafo-Abirem"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "mfantsiman",
+     "name": "Mfantsiman Municipal",
+     "type": "Municipal",
+     "capital": "Saltpond",
+     "constituencies": [
+      "Mfantseman"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "twifo-atti-morkwa",
+     "name": "Twifo Atti Morkwa",
+     "type": "District",
+     "capital": "Twifo Praso",
+     "constituencies": [
+      "Twifo-Atti Morkwa"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "twifo-heman-lower-denkyira",
+     "name": "Twifo/Heman/Lower Denkyira",
+     "type": "District",
+     "capital": "Hemang",
+     "constituencies": [
+      "Hemang Lower Denkyira"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "upper-denkyira-east",
+     "name": "Upper Denkyira East Municipal",
+     "type": "Municipal",
+     "capital": "Dunkwa-on-Offin",
+     "constituencies": [
+      "Upper Denkyira East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "upper-denkyira-west",
+     "name": "Upper Denkyira West",
+     "type": "District",
+     "capital": "Diaso",
+     "constituencies": [
+      "Upper Denkyira West"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "eastern",
+   "name": "Eastern",
+   "capital": "Koforidua",
+   "mmdas": [
+    {
+     "id": "abuakwa-north",
+     "name": "Abuakwa North Municipal",
+     "type": "Municipal",
+     "capital": "Kukurantumi",
+     "constituencies": [
+      "Abuakwa North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "abuakwa-south",
+     "name": "Abuakwa South Municipal",
+     "type": "Municipal",
+     "capital": "Kibi",
+     "constituencies": [
+      "Abuakwa South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "achiase",
+     "name": "Achiase",
+     "type": "District",
+     "capital": "Achiase",
+     "constituencies": [
+      "Achiase"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "akuapim-north",
+     "name": "Akuapim North Municipal",
+     "type": "Municipal",
+     "capital": "Akropong",
+     "constituencies": [
+      "Akuapem North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "akuapim-south",
+     "name": "Akuapim South",
+     "type": "District",
+     "capital": "Aburi",
+     "constituencies": [
+      "Akuapem South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "akyemansa",
+     "name": "Akyemansa",
+     "type": "District",
+     "capital": "Ofoase",
+     "constituencies": [
+      "Ofoase-Ayirebi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asene-manso-akroso",
+     "name": "Asene Manso Akroso",
+     "type": "District",
+     "capital": "Manso",
+     "constituencies": [
+      "Asene Akroso Manso"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "asuogyaman",
+     "name": "Asuogyaman",
+     "type": "District",
+     "capital": "Atimpoku",
+     "constituencies": [
+      "Asuogyaman"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "atiwa-east",
+     "name": "Atiwa East",
+     "type": "District",
+     "capital": "Anyinam",
+     "constituencies": [
+      "Atiwa East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "atiwa-west",
+     "name": "Atiwa West",
+     "type": "District",
+     "capital": "Kwabeng",
+     "constituencies": [
+      "Atiwa West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ayensuano",
+     "name": "Ayensuano",
+     "type": "District",
+     "capital": "Coaltar",
+     "constituencies": [
+      "Ayensuano"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "birim-central",
+     "name": "Birim Central Municipal",
+     "type": "Municipal",
+     "capital": "Akim Oda",
+     "constituencies": [
+      "Akim Oda"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "birim-north",
+     "name": "Birim North",
+     "type": "District",
+     "capital": "New Abirem",
+     "constituencies": [
+      "Abirem"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "birim-south",
+     "name": "Birim South",
+     "type": "District",
+     "capital": "Akim Swedru",
+     "constituencies": [
+      "Akim Swedru"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "denkyembour",
+     "name": "Denkyembour",
+     "type": "District",
+     "capital": "Akwatia",
+     "constituencies": [
+      "Akwatia"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "fanteakwa-north",
+     "name": "Fanteakwa North",
+     "type": "District",
+     "capital": "Begoro",
+     "constituencies": [
+      "Fanteakwa North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "fanteakwa-south",
+     "name": "Fanteakwa South",
+     "type": "District",
+     "capital": "Osino",
+     "constituencies": [
+      "Fanteakwa South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kwaebibirem",
+     "name": "Kwaebibirem Municipal",
+     "type": "Municipal",
+     "capital": "Kade",
+     "constituencies": [
+      "Kade"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kwahu-afram-plains-north",
+     "name": "Kwahu Afram Plains North",
+     "type": "District",
+     "capital": "Donkorkrom",
+     "constituencies": [
+      "Afram Plains North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kwahu-afram-plains-south",
+     "name": "Kwahu Afram Plains South",
+     "type": "District",
+     "capital": "Tease",
+     "constituencies": [
+      "Afram Plains South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kwahu-east",
+     "name": "Kwahu East",
+     "type": "District",
+     "capital": "Abetifi",
+     "constituencies": [
+      "Abetifi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kwahu-south",
+     "name": "Kwahu South",
+     "type": "District",
+     "capital": "Mpraeso",
+     "constituencies": [
+      "Mpraeso"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kwahu-west",
+     "name": "Kwahu West Municipal",
+     "type": "Municipal",
+     "capital": "Nkawkaw",
+     "constituencies": [
+      "Nkawkaw"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "lower-manya-krobo",
+     "name": "Lower Manya Krobo Municipal",
+     "type": "Municipal",
+     "capital": "Krobo Odumase",
+     "constituencies": [
+      "Lower Manya"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "new-juaben-north",
+     "name": "New Juaben North Municipal",
+     "type": "Municipal",
+     "capital": "Effiduase",
+     "constituencies": [
+      "New Juaben North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "new-juaben-south",
+     "name": "New Juaben South Municipal",
+     "type": "Municipal",
+     "capital": "Koforidua",
+     "constituencies": [
+      "New Juaben South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nsawam-adoagyiri",
+     "name": "Nsawam Adoagyiri Municipal",
+     "type": "Municipal",
+     "capital": "Nsawam",
+     "constituencies": [
+      "Nsawam Adoagyiri"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "okere",
+     "name": "Okere",
+     "type": "District",
+     "capital": "Adukrom",
+     "constituencies": [
+      "Okere"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "suhum",
+     "name": "Suhum Municipal",
+     "type": "Municipal",
+     "capital": "Suhum",
+     "constituencies": [
+      "Suhum"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "upper-manya-krobo",
+     "name": "Upper Manya Krobo",
+     "type": "District",
+     "capital": "Asesewa",
+     "constituencies": [
+      "Upper Manya"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "upper-west-akim",
+     "name": "Upper West Akim",
+     "type": "District",
+     "capital": "Adeiso",
+     "constituencies": [
+      "Upper West Akim"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "west-akim",
+     "name": "West Akim Municipal",
+     "type": "Municipal",
+     "capital": "Asamankese",
+     "constituencies": [
+      "Lower West Akim"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "yilo-krobo",
+     "name": "Yilo Krobo Municipal",
+     "type": "Municipal",
+     "capital": "Somanya",
+     "constituencies": [
+      "Yilo Krobo"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "greater-accra",
+   "name": "Greater Accra",
+   "capital": "Accra",
+   "mmdas": [
+    {
+     "id": "ablekuma-central",
+     "name": "Ablekuma Central Municipal",
+     "type": "Municipal",
+     "capital": "Lartebiokorshie",
+     "constituencies": [
+      "Ablekuma Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ablekuma-north",
+     "name": "Ablekuma North Municipal",
+     "type": "Municipal",
+     "capital": "Darkuman",
+     "constituencies": [
+      "Ablekuma North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ablekuma-west",
+     "name": "Ablekuma West Municipal",
+     "type": "Municipal",
+     "capital": "Dansoman",
+     "constituencies": [
+      "Ablekuma West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "accra",
+     "name": "Accra Metropolitan",
+     "type": "Metropolitan",
+     "capital": "Accra",
+     "constituencies": [
+      "Ablekuma South",
+      "Odododiodio",
+      "Okaikwei Central",
+      "Okaikwei South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ada-east",
+     "name": "Ada East",
+     "type": "District",
+     "capital": "Ada Foah",
+     "constituencies": [
+      "Ada"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ada-west",
+     "name": "Ada West",
+     "type": "District",
+     "capital": "Sege",
+     "constituencies": [
+      "Sege"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "adenta",
+     "name": "Adenta Municipal",
+     "type": "Municipal",
+     "capital": "Adenta",
+     "constituencies": [
+      "Adenta"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ashaiman",
+     "name": "Ashaiman Municipal",
+     "type": "Municipal",
+     "capital": "Ashaiman",
+     "constituencies": [
+      "Ashaiman"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ayawaso-central",
+     "name": "Ayawaso Central Municipal",
+     "type": "Municipal",
+     "capital": "Kokomlemle",
+     "constituencies": [
+      "Ayawaso Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ayawaso-east",
+     "name": "Ayawaso East Municipal",
+     "type": "Municipal",
+     "capital": "Nima",
+     "constituencies": [
+      "Ayawaso East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ayawaso-north",
+     "name": "Ayawaso North Municipal",
+     "type": "Municipal",
+     "capital": "Accra New Town",
+     "constituencies": [
+      "Ayawaso North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ayawaso-west-wuogon",
+     "name": "Ayawaso West Wuogon Municipal",
+     "type": "Municipal",
+     "capital": "Dzorwulu",
+     "constituencies": [
+      "Ayawaso West Wuogon"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ga-central",
+     "name": "Ga Central Municipal",
+     "type": "Municipal",
+     "capital": "Sowutuom",
+     "constituencies": [
+      "Anyaa-Sowutuom"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ga-east",
+     "name": "Ga East Municipal",
+     "type": "Municipal",
+     "capital": "Abokobi",
+     "constituencies": [
+      "Dome-Kwabenya"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ga-north",
+     "name": "Ga North Municipal",
+     "type": "Municipal",
+     "capital": "Ofankor",
+     "constituencies": [
+      "Trobu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ga-south",
+     "name": "Ga South Municipal",
+     "type": "Municipal",
+     "capital": "Ngleshie Amanfro",
+     "constituencies": [
+      "Bortianor-Ngleshie-Amanfro",
+      "Domeabra-Obom"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ga-west",
+     "name": "Ga West Municipal",
+     "type": "Municipal",
+     "capital": "Amasaman",
+     "constituencies": [
+      "Amasaman"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "korle-klottey",
+     "name": "Korle-Klottey Municipal",
+     "type": "Municipal",
+     "capital": "Osu",
+     "constituencies": [
+      "Korle Klottey"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kpone-katamanso",
+     "name": "Kpone Katamanso Municipal",
+     "type": "Municipal",
+     "capital": "Kpone",
+     "constituencies": [
+      "Kpone-Katamanso"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "krowor",
+     "name": "Krowor Municipal",
+     "type": "Municipal",
+     "capital": "Nungua",
+     "constituencies": [
+      "Krowor"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "la-dade-kotopon",
+     "name": "La Dade Kotopon Municipal",
+     "type": "Municipal",
+     "capital": "La",
+     "constituencies": [
+      "La Dadekotopon"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "la-nkwantanang-madina",
+     "name": "La Nkwantanang Madina Municipal",
+     "type": "Municipal",
+     "capital": "Madina",
+     "constituencies": [
+      "Abokobi-Madina"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ledzokuku",
+     "name": "Ledzokuku Municipal",
+     "type": "Municipal",
+     "capital": "Teshie",
+     "constituencies": [
+      "Ledzokuku"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ningo-prampram",
+     "name": "Ningo Prampram",
+     "type": "District",
+     "capital": "Prampram",
+     "constituencies": [
+      "Ningo-Prampram"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "okaikwei-north",
+     "name": "Okaikwei North Municipal",
+     "type": "Municipal",
+     "capital": "Tesano",
+     "constituencies": [
+      "Okaikwei North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "shai-osudoku",
+     "name": "Shai Osudoku",
+     "type": "District",
+     "capital": "Dodowa",
+     "constituencies": [
+      "Shai-Osudoku"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tema",
+     "name": "Tema Metropolitan",
+     "type": "Metropolitan",
+     "capital": "Tema",
+     "constituencies": [
+      "Tema Central",
+      "Tema East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tema-west",
+     "name": "Tema West Municipal",
+     "type": "Municipal",
+     "capital": "Tema Community 18",
+     "constituencies": [
+      "Tema West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "weija-gbawe",
+     "name": "Weija Gbawe Municipal",
+     "type": "Municipal",
+     "capital": "Weija",
+     "constituencies": [
+      "Weija"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "north-east",
+   "name": "North East",
+   "capital": "Nalerigu",
+   "mmdas": [
+    {
+     "id": "bunkpurugu-nyankpanduri",
+     "name": "Bunkpurugu Nyankpanduri",
+     "type": "District",
+     "capital": "Bunkpurugu",
+     "constituencies": [
+      "Bunkpurugu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "chereponi",
+     "name": "Chereponi",
+     "type": "District",
+     "capital": "Chereponi",
+     "constituencies": [
+      "Chereponi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "east-mamprusi",
+     "name": "East Mamprusi Municipal",
+     "type": "Municipal",
+     "capital": "Nalerigu",
+     "constituencies": [
+      "Nalerigu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "mamprugu-moagduri",
+     "name": "Mamprugu Moagduri",
+     "type": "District",
+     "capital": "Yagaba",
+     "constituencies": [
+      "Yagaba-Kubori"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "west-mamprusi",
+     "name": "West Mamprusi Municipal",
+     "type": "Municipal",
+     "capital": "Walewale",
+     "constituencies": [
+      "Walewale"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "yunyoo-nasuan",
+     "name": "Yunyoo-Nasuan",
+     "type": "District",
+     "capital": "Yunyoo",
+     "constituencies": [
+      "Yunyoo"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "northern",
+   "name": "Northern",
+   "capital": "Tamale",
+   "mmdas": [
+    {
+     "id": "gushegu",
+     "name": "Gushegu Municipal",
+     "type": "Municipal",
+     "capital": "Gushegu",
+     "constituencies": [
+      "Gushegu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "karaga",
+     "name": "Karaga",
+     "type": "District",
+     "capital": "Karaga",
+     "constituencies": [
+      "Karaga"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kpandai",
+     "name": "Kpandai",
+     "type": "District",
+     "capital": "Kpandai",
+     "constituencies": [
+      "Kpandai"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kumbungu",
+     "name": "Kumbungu",
+     "type": "District",
+     "capital": "Kumbungu",
+     "constituencies": [
+      "Kumbungu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "mion",
+     "name": "Mion",
+     "type": "District",
+     "capital": "Sang",
+     "constituencies": [
+      "Mion"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nanton",
+     "name": "Nanton",
+     "type": "District",
+     "capital": "Nanton",
+     "constituencies": [
+      "Nanton"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nanumba-north",
+     "name": "Nanumba North Municipal",
+     "type": "Municipal",
+     "capital": "Bimbilla",
+     "constituencies": [
+      "Bimbilla"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nanumba-south",
+     "name": "Nanumba South",
+     "type": "District",
+     "capital": "Wulensi",
+     "constituencies": [
+      "Wulensi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "saboba",
+     "name": "Saboba",
+     "type": "District",
+     "capital": "Saboba",
+     "constituencies": [
+      "Saboba"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sagnarigu",
+     "name": "Sagnarigu Municipal",
+     "type": "Municipal",
+     "capital": "Sagnarigu",
+     "constituencies": [
+      "Sagnarigu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "savelugu",
+     "name": "Savelugu Municipal",
+     "type": "Municipal",
+     "capital": "Savelugu",
+     "constituencies": [
+      "Savelugu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tamale",
+     "name": "Tamale Metropolitan",
+     "type": "Metropolitan",
+     "capital": "Tamale",
+     "constituencies": [
+      "Tamale Central",
+      "Tamale North",
+      "Tamale South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tatale-sanguli",
+     "name": "Tatale Sanguli",
+     "type": "District",
+     "capital": "Tatale",
+     "constituencies": [
+      "Tatale-Sanguli"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tolon",
+     "name": "Tolon",
+     "type": "District",
+     "capital": "Tolon",
+     "constituencies": [
+      "Tolon"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "yendi",
+     "name": "Yendi Municipal",
+     "type": "Municipal",
+     "capital": "Yendi",
+     "constituencies": [
+      "Yendi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "zabzugu",
+     "name": "Zabzugu",
+     "type": "District",
+     "capital": "Zabzugu",
+     "constituencies": [
+      "Zabzugu"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "oti",
+   "name": "Oti",
+   "capital": "Dambai",
+   "mmdas": [
+    {
+     "id": "biakoye",
+     "name": "Biakoye",
+     "type": "District",
+     "capital": "Nkonya Ahenkro",
+     "constituencies": [
+      "Biakoye"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "guan",
+     "name": "Guan",
+     "type": "District",
+     "capital": "Likpe-Mate",
+     "constituencies": [
+      "Guan"
+     ],
+     "hasShape": false
+    },
+    {
+     "id": "jasikan",
+     "name": "Jasikan",
+     "type": "District",
+     "capital": "Jasikan",
+     "constituencies": [
+      "Buem"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kadjebi",
+     "name": "Kadjebi",
+     "type": "District",
+     "capital": "Kadjebi",
+     "constituencies": [
+      "Akan"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "krachi-east",
+     "name": "Krachi East Municipal",
+     "type": "Municipal",
+     "capital": "Dambai",
+     "constituencies": [
+      "Krachi East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "krachi-nchumuru",
+     "name": "Krachi Nchumuru",
+     "type": "District",
+     "capital": "Chinderi",
+     "constituencies": [
+      "Krachi Nchumuru"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "krachi-west",
+     "name": "Krachi West",
+     "type": "District",
+     "capital": "Kete Krachi",
+     "constituencies": [
+      "Krachi West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nkwanta-north",
+     "name": "Nkwanta North",
+     "type": "District",
+     "capital": "Kpassa",
+     "constituencies": [
+      "Nkwanta North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nkwanta-south",
+     "name": "Nkwanta South Municipal",
+     "type": "Municipal",
+     "capital": "Nkwanta",
+     "constituencies": [
+      "Nkwanta South"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "savannah",
+   "name": "Savannah",
+   "capital": "Damongo",
+   "mmdas": [
+    {
+     "id": "bole",
+     "name": "Bole",
+     "type": "District",
+     "capital": "Bole",
+     "constituencies": [
+      "Bole"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "central-gonja",
+     "name": "Central Gonja",
+     "type": "District",
+     "capital": "Buipe",
+     "constituencies": [
+      "Yapei-Kusawgu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "east-gonja",
+     "name": "East Gonja Municipal",
+     "type": "Municipal",
+     "capital": "Salaga",
+     "constituencies": [
+      "Salaga South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "north-east-gonja",
+     "name": "North East Gonja",
+     "type": "District",
+     "capital": "Kpalbe",
+     "constituencies": [
+      "Salaga North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "north-gonja",
+     "name": "North Gonja",
+     "type": "District",
+     "capital": "Daboya",
+     "constituencies": [
+      "Daboya-Mankarigu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sawla-tuna-kalba",
+     "name": "Sawla-Tuna-Kalba",
+     "type": "District",
+     "capital": "Sawla",
+     "constituencies": [
+      "Sawla-Tuna-Kalba"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "west-gonja",
+     "name": "West Gonja Municipal",
+     "type": "Municipal",
+     "capital": "Damongo",
+     "constituencies": [
+      "Damongo"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "upper-east",
+   "name": "Upper East",
+   "capital": "Bolgatanga",
+   "mmdas": [
+    {
+     "id": "bawku",
+     "name": "Bawku Municipal",
+     "type": "Municipal",
+     "capital": "Bawku",
+     "constituencies": [
+      "Bawku Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bawku-west",
+     "name": "Bawku West",
+     "type": "District",
+     "capital": "Zebilla",
+     "constituencies": [
+      "Zebilla"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "binduri",
+     "name": "Binduri",
+     "type": "District",
+     "capital": "Binduri",
+     "constituencies": [
+      "Binduri"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bolgatanga-east",
+     "name": "Bolgatanga East",
+     "type": "District",
+     "capital": "Zuarungu",
+     "constituencies": [
+      "Bolgatanga East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bolgatanga",
+     "name": "Bolgatanga Municipal",
+     "type": "Municipal",
+     "capital": "Bolgatanga",
+     "constituencies": [
+      "Bolgatanga Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bongo",
+     "name": "Bongo",
+     "type": "District",
+     "capital": "Bongo",
+     "constituencies": [
+      "Bongo"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "builsa-north",
+     "name": "Builsa North Municipal",
+     "type": "Municipal",
+     "capital": "Sandema",
+     "constituencies": [
+      "Builsa North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "builsa-south",
+     "name": "Builsa South",
+     "type": "District",
+     "capital": "Fumbisi",
+     "constituencies": [
+      "Builsa South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "garu",
+     "name": "Garu",
+     "type": "District",
+     "capital": "Garu",
+     "constituencies": [
+      "Garu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kassena-nankana",
+     "name": "Kassena Nankana Municipal",
+     "type": "Municipal",
+     "capital": "Navrongo",
+     "constituencies": [
+      "Navrongo Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kassena-nankana-west",
+     "name": "Kassena Nankana West",
+     "type": "District",
+     "capital": "Paga",
+     "constituencies": [
+      "Chiana-Paga"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nabdam",
+     "name": "Nabdam",
+     "type": "District",
+     "capital": "Nangodi",
+     "constituencies": [
+      "Nabdam"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "pusiga",
+     "name": "Pusiga",
+     "type": "District",
+     "capital": "Pusiga",
+     "constituencies": [
+      "Pusiga"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "talensi",
+     "name": "Talensi",
+     "type": "District",
+     "capital": "Tongo",
+     "constituencies": [
+      "Talensi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tempane",
+     "name": "Tempane",
+     "type": "District",
+     "capital": "Tempane",
+     "constituencies": [
+      "Tempane"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "upper-west",
+   "name": "Upper West",
+   "capital": "Wa",
+   "mmdas": [
+    {
+     "id": "daffiama-bussie-issa",
+     "name": "Daffiama Bussie Issa",
+     "type": "District",
+     "capital": "Issa",
+     "constituencies": [
+      "Daffiama-Bussie-Issa"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "jirapa",
+     "name": "Jirapa Municipal",
+     "type": "Municipal",
+     "capital": "Jirapa",
+     "constituencies": [
+      "Jirapa"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "lambussie-karni",
+     "name": "Lambussie Karni",
+     "type": "District",
+     "capital": "Lambussie",
+     "constituencies": [
+      "Lambussie"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "lawra",
+     "name": "Lawra Municipal",
+     "type": "Municipal",
+     "capital": "Lawra",
+     "constituencies": [
+      "Lawra"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nadowli-kaleo",
+     "name": "Nadowli-Kaleo",
+     "type": "District",
+     "capital": "Nadowli",
+     "constituencies": [
+      "Nadowli Kaleo"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nandom",
+     "name": "Nandom Municipal",
+     "type": "Municipal",
+     "capital": "Nandom",
+     "constituencies": [
+      "Nandom"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sissala-east",
+     "name": "Sissala East Municipal",
+     "type": "Municipal",
+     "capital": "Tumu",
+     "constituencies": [
+      "Sissala East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sissala-west",
+     "name": "Sissala West",
+     "type": "District",
+     "capital": "Gwollu",
+     "constituencies": [
+      "Sissala West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "wa-east",
+     "name": "Wa East",
+     "type": "District",
+     "capital": "Funsi",
+     "constituencies": [
+      "Wa East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "wa",
+     "name": "Wa Municipal",
+     "type": "Municipal",
+     "capital": "Wa",
+     "constituencies": [
+      "Wa Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "wa-west",
+     "name": "Wa West",
+     "type": "District",
+     "capital": "Wechiau",
+     "constituencies": [
+      "Wa West"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "volta",
+   "name": "Volta",
+   "capital": "Ho",
+   "mmdas": [
+    {
+     "id": "adaklu",
+     "name": "Adaklu",
+     "type": "District",
+     "capital": "Adaklu Waya",
+     "constituencies": [
+      "Adaklu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "afadzato-south",
+     "name": "Afadzato South",
+     "type": "District",
+     "capital": "Ve Golokwati",
+     "constituencies": [
+      "Afadjato South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "agotime-ziope",
+     "name": "Agotime Ziope",
+     "type": "District",
+     "capital": "Kpetoe",
+     "constituencies": [
+      "Agotime-Ziope"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "akatsi-north",
+     "name": "Akatsi North",
+     "type": "District",
+     "capital": "Ave-Dakpa",
+     "constituencies": [
+      "Akatsi North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "akatsi-south",
+     "name": "Akatsi South",
+     "type": "District",
+     "capital": "Akatsi",
+     "constituencies": [
+      "Akatsi South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "anloga",
+     "name": "Anloga",
+     "type": "District",
+     "capital": "Anloga",
+     "constituencies": [
+      "Anlo"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "central-tongu",
+     "name": "Central Tongu",
+     "type": "District",
+     "capital": "Adidome",
+     "constituencies": [
+      "Central Tongu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ho",
+     "name": "Ho Municipal",
+     "type": "Municipal",
+     "capital": "Ho",
+     "constituencies": [
+      "Ho Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ho-west",
+     "name": "Ho West",
+     "type": "District",
+     "capital": "Dzolokpuita",
+     "constituencies": [
+      "Ho West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "hohoe",
+     "name": "Hohoe Municipal",
+     "type": "Municipal",
+     "capital": "Hohoe",
+     "constituencies": [
+      "Hohoe"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "keta",
+     "name": "Keta Municipal",
+     "type": "Municipal",
+     "capital": "Keta",
+     "constituencies": [
+      "Keta"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ketu-north",
+     "name": "Ketu North Municipal",
+     "type": "Municipal",
+     "capital": "Dzodze",
+     "constituencies": [
+      "Ketu North"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ketu-south",
+     "name": "Ketu South Municipal",
+     "type": "Municipal",
+     "capital": "Denu",
+     "constituencies": [
+      "Ketu South"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "kpando",
+     "name": "Kpando Municipal",
+     "type": "Municipal",
+     "capital": "Kpando",
+     "constituencies": [
+      "Kpando"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "north-dayi",
+     "name": "North Dayi",
+     "type": "District",
+     "capital": "Anfoega",
+     "constituencies": [
+      "North Dayi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "north-tongu",
+     "name": "North Tongu",
+     "type": "District",
+     "capital": "Battor Dugame",
+     "constituencies": [
+      "North Tongu"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "south-dayi",
+     "name": "South Dayi",
+     "type": "District",
+     "capital": "Kpeve",
+     "constituencies": [
+      "South Dayi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "south-tongu",
+     "name": "South Tongu",
+     "type": "District",
+     "capital": "Sogakope",
+     "constituencies": [
+      "South Tongu"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "western",
+   "name": "Western",
+   "capital": "Sekondi-Takoradi",
+   "mmdas": [
+    {
+     "id": "ahanta-west",
+     "name": "Ahanta West Municipal",
+     "type": "Municipal",
+     "capital": "Agona Ahanta",
+     "constituencies": [
+      "Ahanta West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "amenfi-central",
+     "name": "Amenfi Central",
+     "type": "District",
+     "capital": "Manso",
+     "constituencies": [
+      "Amenfi Central"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "amenfi-west",
+     "name": "Amenfi West Municipal",
+     "type": "Municipal",
+     "capital": "Asankragua",
+     "constituencies": [
+      "Amenfi West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "effia-kwesimintsim",
+     "name": "Effia Kwesimintsim Municipal",
+     "type": "Municipal",
+     "capital": "Kwesimintsim",
+     "constituencies": [
+      "Effia",
+      "Kwesimintsim"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "ellembelle",
+     "name": "Ellembelle",
+     "type": "District",
+     "capital": "Nkroful",
+     "constituencies": [
+      "Ellembelle"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "jomoro",
+     "name": "Jomoro Municipal",
+     "type": "Municipal",
+     "capital": "Half Assini",
+     "constituencies": [
+      "Jomoro"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "mpohor",
+     "name": "Mpohor",
+     "type": "District",
+     "capital": "Mpohor",
+     "constituencies": [
+      "Mpohor"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "nzema-east",
+     "name": "Nzema East Municipal",
+     "type": "Municipal",
+     "capital": "Axim",
+     "constituencies": [
+      "Evalue Ajomoro Gwira"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "prestea-huni-valley",
+     "name": "Prestea-Huni Valley Municipal",
+     "type": "Municipal",
+     "capital": "Bogoso",
+     "constituencies": [
+      "Prestea-Huni Valley"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sekondi-takoradi",
+     "name": "Sekondi Takoradi Metropolitan",
+     "type": "Metropolitan",
+     "capital": "Sekondi-Takoradi",
+     "constituencies": [
+      "Essikado-Ketan",
+      "Sekondi",
+      "Takoradi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "shama",
+     "name": "Shama",
+     "type": "District",
+     "capital": "Shama",
+     "constituencies": [
+      "Shama"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "tarkwa-nsuaem",
+     "name": "Tarkwa-Nsuaem Municipal",
+     "type": "Municipal",
+     "capital": "Tarkwa",
+     "constituencies": [
+      "Tarkwa-Nsuaem"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "wassa-amenfi-east",
+     "name": "Wassa Amenfi East Municipal",
+     "type": "Municipal",
+     "capital": "Wassa-Akropong",
+     "constituencies": [
+      "Amenfi East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "wassa-east",
+     "name": "Wassa East",
+     "type": "District",
+     "capital": "Daboase",
+     "constituencies": [
+      "Wassa East"
+     ],
+     "hasShape": true
+    }
+   ]
+  },
+  {
+   "id": "western-north",
+   "name": "Western North",
+   "capital": "Sefwi Wiawso",
+   "mmdas": [
+    {
+     "id": "aowin",
+     "name": "Aowin Municipal",
+     "type": "Municipal",
+     "capital": "Enchi",
+     "constituencies": [
+      "Aowin"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bia-east",
+     "name": "Bia East",
+     "type": "District",
+     "capital": "Adabokrom",
+     "constituencies": [
+      "Bia East"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bia-west",
+     "name": "Bia West",
+     "type": "District",
+     "capital": "Essam",
+     "constituencies": [
+      "Bia West"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bibiani-anhwiaso-bekwai",
+     "name": "Bibiani Anhwiaso Bekwai Municipal",
+     "type": "Municipal",
+     "capital": "Bibiani",
+     "constituencies": [
+      "Bibiani-Anhwiaso-Bekwai"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "bodi",
+     "name": "Bodi",
+     "type": "District",
+     "capital": "Bodi",
+     "constituencies": [
+      "Bodi"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "juaboso",
+     "name": "Juaboso",
+     "type": "District",
+     "capital": "Juaboso",
+     "constituencies": [
+      "Juaboso"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sefwi-akontombra",
+     "name": "Sefwi Akontombra",
+     "type": "District",
+     "capital": "Sefwi Akontombra",
+     "constituencies": [
+      "Sefwi-Akontombra"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "sefwi-wiawso",
+     "name": "Sefwi-Wiawso Municipal",
+     "type": "Municipal",
+     "capital": "Wiawso",
+     "constituencies": [
+      "Sefwi-Wiawso"
+     ],
+     "hasShape": true
+    },
+    {
+     "id": "suaman",
+     "name": "Suaman",
+     "type": "District",
+     "capital": "Dadieso",
+     "constituencies": [
+      "Suaman"
+     ],
+     "hasShape": true
+    }
+   ]
+  }
+ ]
+}
