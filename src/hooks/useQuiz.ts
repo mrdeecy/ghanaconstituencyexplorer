@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { AppData } from '../types';
+import { track } from '../lib/analytics';
 
 export type QuizKind = 'region' | 'district';
 
@@ -40,10 +41,15 @@ export function useQuiz(app: AppData | null) {
   const quizRef = useRef<QuizState | null>(null);
   quizRef.current = quiz;
   useEffect(() => () => window.clearTimeout(timer.current), []);
+  useEffect(() => {
+    if (quiz?.done) track('quiz_complete', { kind: quiz.kind, score: quiz.score, total: quiz.questions.length });
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [quiz?.done]);
 
   const start = useCallback((kind: QuizKind, regionId: string | null = null) => {
     if (!app) return;
     window.clearTimeout(timer.current);
+    track('quiz_start', { kind });
     const pool = kind === 'region'
       ? app.data.regions.map(r => r.id)
       : app.districtsGeo.features.filter(f => f.properties.region === regionId).map(f => f.properties.id);

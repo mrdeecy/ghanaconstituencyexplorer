@@ -19,6 +19,7 @@ import { PlaceResult, type Pin } from './components/PlaceResult';
 import { locatePoint, type Place } from './lib/geocode';
 import type { AssemblyPageProps } from './components/AssemblyPage';
 import { toggleTheme } from './hooks/useTheme';
+import { track, trackPage } from './lib/analytics';
 import { PHONE, useMediaQuery } from './hooks/useMediaQuery';
 
 // the assembly info page is its own chunk: it is not needed for the first paint
@@ -94,11 +95,17 @@ export default function App() {
     const info = route.page === 'info' && route.mmda ? app.mmdaById.get(route.mmda) : null;
     document.title = info ? `${info.mmda.name} · ${info.region.name} Region · Ghana Constituency Explorer`
       : region ? `${region.name} Region · Ghana Constituency Explorer` : 'Ghana Constituency Explorer';
+    // the route as a path, without the searched place (it stays private)
+    const mmdaId = region && route.mmda && app.mmdaById.has(route.mmda) ? route.mmda : null;
+    const picked = mmdaId && !info ? app.mmdaById.get(mmdaId) : null;
+    trackPage([region?.id, mmdaId, mmdaId && route.page].filter(Boolean).join('/'),
+      picked ? `${picked.mmda.name} · ${picked.region.name} Region · Ghana Constituency Explorer` : document.title);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [app, route, nonce]);
 
   const onPick = useCallback((e: SearchEntry) => {
     setPendingConst(e.constituency ?? null);
+    track('search_pick', { kind: e.kind === 'const' ? 'constituency' : e.kind === 'mmda' ? 'assembly' : 'region' });
     navigate(e.region, e.mmda ?? null);
   }, [navigate]);
 
@@ -107,6 +114,7 @@ export default function App() {
     const hit = locatePoint(app, p.lon, p.lat);
     setLocateError(null);
     setDockNonce(n => n + 1);
+    track('place_found', { source: p.source === 'gps' ? 'my_location' : 'search', in_ghana: !!hit });
     const consts = hit ? app.mmdaById.get(hit.mmdaId)?.mmda.constituencies ?? [] : [];
     setPendingConst(consts.length === 1 ? consts[0] : null);
     if (p.source === 'osm') {
@@ -157,10 +165,12 @@ export default function App() {
     const url = window.location.href;
     try {
       if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+        track('share', { method: 'native' });
         await navigator.share({ title: 'Ghana Constituency Explorer', text, url });
         return;
       }
       await navigator.clipboard.writeText(`${text}\n${url}`);
+      track('share', { method: 'copy_link' });
       setToast({ text: pin?.source === 'gps' ? 'Link copied. Your exact location is not included.' : 'Link copied to clipboard', id: Date.now() });
     } catch (e) {
       if ((e as Error).name !== 'AbortError') setToast({ text: 'Could not share. Copy the address bar instead.', id: Date.now() });
@@ -175,6 +185,7 @@ export default function App() {
       pos => { setLocating(false); showPlace({ label: 'Where you are now', sub: '', lon: pos.coords.longitude, lat: pos.coords.latitude, source: 'gps' }); },
       err => {
         setLocating(false);
+        track('locate_failed', { reason: err.code === err.PERMISSION_DENIED ? 'denied' : 'unavailable' });
         setLocateError(err.code === err.PERMISSION_DENIED
           ? 'Location permission was denied. Allow it in your browser, or search for a nearby place instead.'
           : 'Could not get your location. Try again, or search for a nearby place.');

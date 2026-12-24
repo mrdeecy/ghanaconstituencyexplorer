@@ -21,6 +21,15 @@ npm run build-officials  # merge the officials research files into public/data/o
 
 The `dist/` folder is a static site and can be hosted anywhere (Netlify, Vercel, GitHub Pages, any web server). It uses relative paths, so it also works from a subfolder. Offline mode and "Use my location" need HTTPS (or localhost). The service worker is only registered in production builds, so use `npm run build` + `npm run preview` to try offline mode locally.
 
+### Google Analytics (optional)
+Create `.env.production` with your GA4 measurement id (see `.env.example`), then build:
+
+```bash
+VITE_GA_ID=G-XXXXXXXXXX
+```
+
+Without an id the build has no analytics code at all, and `npm run dev` never sends anything. In GA, open Admin › Data streams › your web stream › Enhanced measurement › Page views › advanced settings and turn off **Page changes based on browser history events**: the app sends its own page views (`/ashanti`, `/ashanti/kumasi`, `/ashanti/kumasi/info`) and would otherwise be counted twice. Events: `search_pick` (region, assembly or constituency), `place_found` (search or my location, inside Ghana or not), `locate_failed`, `share`, `quiz_start`, `quiz_complete` (score) and `theme_change`. Searched text, place names and coordinates are never sent. The code is in `src/lib/analytics.ts`.
+
 ## Features
 - Only Ghana on screen, floating on a soft gradient background
 - Hover a region to see its number of assemblies and constituencies. Only one tooltip is ever shown, and it disappears as soon as the pointer leaves the map.

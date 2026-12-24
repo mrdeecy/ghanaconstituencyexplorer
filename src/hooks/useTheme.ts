@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import type { Theme } from '../lib/colors';
+import { track } from '../lib/analytics';
 
 export type { Theme };
 type Pref = Theme | null; // null: follow the device setting
@@ -69,6 +70,7 @@ export function toggleTheme() {
   const next: Theme = snap.theme === 'dark' ? 'light' : 'dark';
   save(next);
   commit(next);
+  track('theme_change', { theme: next });
 }
 
 /** forget the choice and follow the device again */
